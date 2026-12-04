@@ -1,40 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
-import { courses } from '@/lib/courses';
-import { CourseSearch } from '@/components/CourseSearch';
-import { BrandMark, Highlight } from '@/components/home/SectionHeading';
-import { paths } from '@/data/paths';
-
-export const metadata: Metadata = {
-  title: 'Live Courses',
-  description: 'Live, mentor-led courses in AI, cloud, data engineering, full stack development, databases and programming. See the syllabus, level and duration of every course.',
-};
-
-export default async function CoursesPage({ searchParams }: { searchParams: Promise<{ category?: string | string[]; q?: string | string[] }> }) {
-  const { category, q } = await searchParams;
-  return <div className="bg-subtle">
-    <div className="mx-auto max-w-7xl px-4 pb-12 pt-8 sm:px-6 lg:pt-12">
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-center lg:gap-10">
-      <div>
-      <h1 className="isolate text-[2.4rem] font-semibold leading-[1.05] tracking-[-0.045em] text-ink sm:text-5xl">
-        <BrandMark className="mr-[0.3em] inline-block h-[0.6em] w-auto -translate-y-[0.05em] align-baseline drop-shadow-[0_0_0.6px_rgb(10_10_11/0.45)]" />
-        Live <Highlight>courses</Highlight>
-      </h1>
-      <p className="mt-4 max-w-2xl text-lg leading-8 text-neutral-600">Every course is taught live by an industry mentor. Open any course to see the full syllabus, level and duration.</p>
-      </div>
-
-      {/* Most visitors want a job, not one tool: point them to the paths first. */}
-      <div className="rounded-[16px] border border-neutral-200 bg-surface p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="text-[15px] text-neutral-700"><span className="font-semibold text-ink">Aiming for a job role?</span> Start with a career path. It bundles the right courses in order.</p>
-          <Link href="/request-callback?course=Not%20sure%20yet" className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-accent underline-offset-4 hover:underline">Help me choose <ArrowRight aria-hidden="true" className="size-4" /></Link>
-        </div>
-        <ul className="mt-4 flex flex-wrap gap-2">{paths.map(p => <li key={p.id}><Link href={`/paths/${p.id}`} className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-subtle px-4 py-2 text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent">{p.label}</Link></li>)}</ul>
-      </div>
-      </div>
-
-      <CourseSearch courses={courses} initialCategory={typeof category === 'string' ? category : undefined} initialQuery={typeof q === 'string' ? q.slice(0, 80) : ''} />
-    </div>
-  </div>;
+import { redirect } from 'next/navigation';
+import { ArrowRight, Search, Layers3, GraduationCap, MonitorPlay } from 'lucide-react';
+import { courses, domains, categoryAliases } from '@/lib/courses';
+import { DomainCards } from '@/components/courses/DomainCards';
+export const metadata: Metadata = {title:'Live Courses',description:'Choose an Academy-aligned engineering domain, then explore its live courses.'};
+export default async function CoursesPage({searchParams}:{searchParams:Promise<{category?:string|string[];q?:string|string[]}>}) {
+  const {category,q}=await searchParams;const query=typeof q==='string'?q.slice(0,100):'';
+  if(typeof category==='string') { const id=domains.find(d=>d.id===category)?.id ?? categoryAliases[category];if(id&&domains.some(d=>d.id===id))redirect(`/courses/domain/${id}${query?`?q=${encodeURIComponent(query)}`:''}`); }
+  return <div className="bg-subtle"><section className="relative isolate overflow-hidden border-b border-neutral-200 bg-surface"><div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_1px_1px,rgb(47_84_235/0.12)_1px,transparent_0)] [background-size:24px_24px] [mask-image:linear-gradient(to_bottom,black,transparent)]"/><div className="mx-auto grid max-w-7xl items-center gap-8 px-4 py-10 sm:px-6 sm:py-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]"><div><p className="text-xs font-bold uppercase tracking-[0.17em] text-accent">TinitiateAI · Live learning</p><h1 className="mt-4 text-4xl font-semibold leading-[1.06] tracking-[-0.045em] text-ink sm:text-5xl lg:text-[3.7rem]">Choose your domain.<br/><span className="bg-[linear-gradient(100deg,#2f54eb,#7c3aed)] bg-clip-text text-transparent">Build your expertise.</span></h1><p className="mt-5 max-w-xl text-lg leading-8 text-neutral-600">Start with the engineering domain that fits your goal. Explore its Academy-aligned courses, then learn live with a mentor.</p><div className="mt-7 flex flex-wrap gap-3"><a href="#domains" className="inline-flex items-center gap-2 rounded-full bg-accent px-6 py-3 font-semibold text-white">Explore domains <ArrowRight aria-hidden="true" className="size-4"/></a><Link href="/request-callback" className="rounded-full border border-neutral-200 bg-surface px-6 py-3 font-semibold text-ink hover:border-accent">Help me choose</Link></div></div><div className="relative overflow-hidden rounded-[24px] bg-[#111e35] p-6 text-white sm:p-8"><div aria-hidden="true" className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,#4338ca,transparent_75%)]"/><div className="relative"><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#fff200]">Your learning map</p><div className="mt-5 grid grid-cols-2 gap-3">{[{n:domains.length,label:'Domains',Icon:Layers3},{n:courses.length,label:'Active tracks',Icon:GraduationCap}].map(({n,label,Icon})=><div key={label} className="rounded-2xl border border-white/15 bg-white/10 p-4"><Icon aria-hidden="true" className="size-5 text-[#fff200]"/><p className="mt-2 text-3xl font-semibold">{n}</p><p className="text-sm text-white/80">{label}</p></div>)}</div><div className="mt-4 flex gap-3 rounded-2xl border border-white/15 p-4"><MonitorPlay aria-hidden="true" className="size-5 shrink-0 text-[#fff200]"/><div><p className="font-semibold">Preview before enrolling</p><Link href="/masterclasses" className="mt-2 inline-flex items-center gap-1 text-sm text-[#fff200]">Explore Free MasterClasses <ArrowRight aria-hidden="true" className="size-4"/></Link></div></div></div></div></div></section>
+  <section id="domains" className="mx-auto max-w-7xl scroll-mt-28 px-4 py-12 sm:px-6 sm:py-16"><div className="mb-7 flex flex-wrap items-end justify-between gap-5"><div><p className="text-xs font-bold uppercase tracking-[0.15em] text-accent">Start here</p><h2 className="mt-2 text-3xl font-semibold tracking-[-0.035em] text-ink">Explore by domain</h2><p className="mt-2 text-neutral-600">Choose a domain to see its courses.</p></div><form action="/courses" method="get" role="search" className="flex w-full max-w-md items-center gap-2 rounded-full border border-neutral-300 bg-surface p-1.5 pl-4"><Search aria-hidden="true" className="size-5 shrink-0 text-neutral-500"/><input name="q" defaultValue={query} aria-label="Find a course domain" placeholder="Find Python, SQL, AI…" className="min-w-0 flex-1 bg-transparent py-2 text-sm text-ink outline-none"/><button type="submit" className="rounded-full bg-accent px-5 py-2 text-sm font-semibold text-white">Find</button></form></div><DomainCards query={query}/></section></div>;
 }

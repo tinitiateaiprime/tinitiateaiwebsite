@@ -1,4 +1,4 @@
-import type { Course } from '@/lib/courses';
+import { domains, type Course, type DomainId } from '@/lib/courses';
 
 /**
  * courses.json descriptions mix visitor-facing text with import notes
@@ -63,17 +63,7 @@ export function formatDuration(value?: string) {
 
 export const formatLevel = (value?: string) => value ? value[0].toUpperCase() + value.slice(1) : 'All levels';
 
-/** Course categories for browsing. First matching rule wins. */
-export const categories = [
-  { id: 'ai', label: 'AI & GenAI', test: /gpt|langchain|huggingface|\bai\b/i },
-  { id: 'data', label: 'Data Engineering', test: /data-engineering|spark|kafka|airflow|snowflake|snowpark|snowpipe|redshift|glue|emr|athena|kinesis|dataflow|bigquery|pubsub|gcs|adf|databricks|delta|synapse|adls|event-hubs|stream-analytics|aws-s3|lambda|step-functions|csv|json|xml|parquet|pyspark/i },
-  { id: 'cloud', label: 'Cloud & DevOps', test: /aws|azure|gcp|docker|kubernetes|linux|terraform|jenkins|github-actions|gitlab|circleci|devops|amplify|netlify|vercel|bitbucket|git/i },
-  { id: 'web', label: 'Web & Full Stack', test: /react|angular|next|typescript|javascript|html|css|bootstrap|node|full-stack|spring|django|flask|fastapi|dotnet/i },
-  { id: 'data-bi', label: 'Databases & BI', test: /sql|mysql|postgres|oracle|mongodb|power-?bi|tableau|visualization|quicksight|rds/i },
-  { id: 'programming', label: 'Programming', test: /python|java|data-structures/i },
-] as const;
-export type CategoryId = (typeof categories)[number]['id'];
-
-export function courseCategory(course: Course): CategoryId {
-  return categories.find(c => c.test.test(course.slug))?.id ?? 'programming';
-}
+// The Academy catalogue defines the domains; no keyword-based classification.
+export const categories = domains;
+export type CategoryId = DomainId;
+export function courseCategory(course: Course): CategoryId { return course.domain; }

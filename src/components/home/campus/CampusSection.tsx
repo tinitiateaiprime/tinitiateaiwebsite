@@ -13,10 +13,10 @@ const visit = {
   shortName: 'KITS Warangal',
   college: 'Kakatiya Institute of Technology & Science',
   location: 'Warangal, Telangana',
-  description: 'TINITIATE visited KITS Warangal to meet graduating students, share real career pathways, and conduct a focused on-campus assessment bringing industry expectations and student potential into the same room.',
+  description: 'TinitiateAI visited KITS Warangal to meet graduating students, share real career pathways, and conduct a focused on-campus assessment bringing industry expectations and student potential into the same room.',
   moments: [
-    { id: 'welcome', label: 'Institutional welcome', caption: 'A formal welcome marking the start of a meaningful campus partnership.', image: '/images/campus/kits-formal-welcome.webp', alt: 'TINITIATE representative receiving a formal welcome at KITS Warangal', position: 'center 43%', fit: 'cover' },
-    { id: 'campus-day', label: 'A day on campus', caption: 'Student interaction, a panel conversation, and a formal welcome shown together.', image: '/images/campus/kits-day-on-campus.webp', alt: 'KITS Warangal students, a panel discussion, and a formal welcome during TINITIATE’s campus visit', position: 'center', fit: 'contain' },
+    { id: 'welcome', label: 'Institutional welcome', caption: 'A formal welcome marking the start of a meaningful campus partnership.', image: '/images/campus/kits-formal-welcome.webp', alt: 'TinitiateAI representative receiving a formal welcome at KITS Warangal', position: 'center 43%', fit: 'cover' },
+    { id: 'campus-day', label: 'A day on campus', caption: 'Student interaction, a panel conversation, and a formal welcome shown together.', image: '/images/campus/kits-day-on-campus.webp', alt: 'KITS Warangal students, a panel discussion, and a formal welcome during TinitiateAI’s campus visit', position: 'center', fit: 'contain' },
   ],
 };
 const journey = [

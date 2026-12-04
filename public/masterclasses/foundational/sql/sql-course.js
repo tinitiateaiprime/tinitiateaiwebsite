@@ -946,7 +946,7 @@ onmessage = async ({ data }) => {
     errLines = [];
     if (window.CodeMirror) {
       cm = window.CodeMirror(host, {
-        value: code, mode: 'text/x-pgsql', theme: 'tinitiate', lineNumbers: true, lineWrapping: true, indentUnit: 4, tabSize: 4,
+        value: code, mode: 'text/x-pgsql', theme: 'TinitiateAI', lineNumbers: true, lineWrapping: true, indentUnit: 4, tabSize: 4,
         matchBrackets: true, viewportMargin: Infinity, spellcheck: false, autocorrect: false, autocapitalize: false,
         extraKeys: {
           'Ctrl-Enter': runCode, 'Cmd-Enter': runCode,

@@ -14,7 +14,6 @@ export const masterclassVerticals: { name: string; description: string; tracks: 
     { name: 'Snowflake Data Engineering', logo: icons + 'snowflake.svg', technology: 'Snowflake', href: '/masterclasses/snowflake-dataengineering/index.html', kind: 'MasterClass' },
     { name: 'AWS Data Engineering', logo: icons + 'aws.svg', technology: 'AWS', href: '/masterclasses/aws-dataengineering/index.html', kind: 'MasterClass' },
     { name: 'Azure Data Engineering', logo: icons + 'azure.svg', technology: 'Microsoft Azure', href: '/masterclasses/azure-dataengineering/index.html', kind: 'MasterClass' },
-    { name: 'GCP Data Engineering', logo: icons + 'google-cloud.svg', technology: 'Google Cloud', href: '/courses/gcp-data-engineering', kind: 'Course overview' },
     { name: 'Databricks Data Engineering', logo: icons + 'databricks.svg', technology: 'Databricks', href: '/masterclasses/databricks-dataengineering/index.html', kind: 'MasterClass' },
     { name: 'PySpark Data Engineering', logo: icons + 'spark.svg', technology: 'Apache Spark', href: '/masterclasses/pyspark/index.html', kind: 'MasterClass' },
   ] },

@@ -47,7 +47,6 @@ const categories: Category[] = [
       { name: 'AWS Data Engineering', sub: 'S3, Glue, Athena and Redshift', href: `${mc}/aws-dataengineering/index.html`, logo: 'aws' },
       { name: 'Snowflake', sub: 'Cloud data warehouse workflows', href: `${mc}/snowflake-dataengineering/index.html`, logo: 'snowflake' },
       { name: 'Azure Data Engineering', sub: 'ADF, ADLS, Synapse and Databricks', href: `${mc}/azure-dataengineering/index.html`, logo: 'azure' },
-      { name: 'GCP Data Engineering', sub: 'BigQuery, Dataflow and Pub/Sub', href: '/courses/gcp-data-engineering', logo: 'google-cloud', tag: 'Course' },
       { name: 'On-Prem Pandas', sub: 'Pandas, Polars and SQL locally', href: `${mc}/data-engineering/onprem-pandas-polars-sql/index.html`, logo: 'pandas' },
       { name: 'DuckDB', sub: 'Fast in-process analytics', href: `${mc}/data-engineering/duckdb/index.html`, logo: 'duckdb' },
     ] },

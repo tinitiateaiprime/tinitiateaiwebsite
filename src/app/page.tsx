@@ -5,7 +5,6 @@ import { PopularCourses } from '@/components/home/courses/PopularCourses';
 import { PathsSection } from '@/components/home/courses/PathsSection';
 import { TrainingServices } from '@/components/home/services/TrainingServices';
 import { WhyChooseSection } from '@/components/home/why/WhyChooseSection';
-import { DomainsSection } from '@/components/home/domains/DomainsSection';
 import { ToolsMarquee } from '@/components/home/ToolsMarquee';
 import { FounderNote } from '@/components/home/FounderNote';
 import { CampusSection } from '@/components/home/campus/CampusSection';
@@ -26,7 +25,6 @@ export default function HomePage() {
     <PathsSection />
     <TrainingServices />
     <WhyChooseSection />
-    <DomainsSection />
     <ToolsMarquee />
     <FounderNote />
     <CampusSection />

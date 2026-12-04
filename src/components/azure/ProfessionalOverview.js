@@ -23,7 +23,7 @@ const HERO = {
   title: "Professional Training",
   subtitle:
     "Deep-dive programs for working professionals and serious learners in Databases, Cloud, DevOps, Web, Data Engineering, Analytics, and AI.",
-  badge: "Professional Training • TINITIATE",
+  badge: "Professional Training • TinitiateAI",
 };
 
 function safeHref(href, fallback = "/training/professional-training") {

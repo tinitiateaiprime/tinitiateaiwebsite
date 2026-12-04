@@ -170,7 +170,7 @@
   .sql-header-actions > .sql-book { display: inline-flex; }
   .sql-logo img { width: 210px; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1280px) {
   .sql-header-row > .sql-logo img { width: 190px; }
   .sql-header-nav { display: block; position: static; padding: 0; max-height: none; overflow: visible; background: transparent; border: 0; }
   .sql-header-nav > ul { display: flex; align-items: center; gap: 2px; }
@@ -186,3 +186,7 @@
   .sql-header-row > .sql-logo img { width: 230px; }
   .sql-header-nav > ul > li > a, .sql-header-nav summary { padding-inline: 14px; }
 }
+
+/* Day1 Job-Programs: compact desktop navigation */
+@media (min-width:1280px) { .sql-header-row > .sql-logo img { width:190px; } .sql-header-nav > ul > li > a, .sql-header-nav summary { padding-inline:8px; font-size:14px; } }
+@media (min-width:1536px) { .sql-header-row > .sql-logo img { width:230px; } }

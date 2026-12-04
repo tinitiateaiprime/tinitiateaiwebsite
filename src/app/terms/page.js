@@ -185,7 +185,7 @@ const sections = [
     { text: 'Email: contact@tinitiateai.com' },
     { text: 'Website: www.tinitiateai.com' },
     { text: 'Phone: +91 6309123485' },
-    { text: 'Address: Tinitiate AI, 3rd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India' },
+    { text: 'Address: Tinitiate AI, 2nd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India' },
   ] },
 ]
 

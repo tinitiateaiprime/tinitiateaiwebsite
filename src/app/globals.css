@@ -173,3 +173,31 @@ main pre { max-width:100%; overflow-x:auto; }
   html {scroll-behavior:auto}
   *,*::before,*::after {animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+/* AI Slingshot — approved compact header offer. */
+.ai-slingshot-offer { display:inline-grid !important; place-items:center; flex:none; width:148px; height:82px; max-width:100%; padding:0 !important; margin:0; border:0; background:transparent; border-radius:14px; line-height:1; text-decoration:none; cursor:pointer; isolation:isolate; vertical-align:middle; transition:transform .2s ease; }
+.ai-slingshot-offer picture,.ai-slingshot-offer img { display:block !important; width:100% !important; height:100% !important; max-width:100% !important; object-fit:contain; padding:0 !important; margin:0 !important; border:0 !important; border-radius:0 !important; }
+.ai-slingshot-offer:hover { transform:translateY(-2px) scale(1.04); }
+.ai-slingshot-offer:focus-visible { outline:3px solid #2f54eb; outline-offset:2px; }
+[data-theme=dark] .ai-slingshot-offer { filter:drop-shadow(0 0 9px #6379ff45); }
+.ai-offer-main-row { max-width:1450px !important; gap:8px !important; }
+.ai-offer-main-row .ai-offer-actions { flex:none; gap:6px; }
+.ai-offer-main-row .ai-offer-logo { width:190px; }
+.ai-offer-main-row .ai-offer-main-nav > ul > li > :is(a,button) { padding-inline:8px; font-size:14px; white-space:nowrap; }
+.ai-offer-main-row .ai-offer-book { padding-inline:16px; white-space:nowrap; }
+@media(min-width:1280px) { .ai-offer-main-row .ai-offer-main-nav { display:block !important; } .ai-offer-menu-button,.ai-offer-mobile-nav { display:none !important; } }
+@media(max-width:1279px) { .ai-offer-main-row .ai-offer-main-nav { display:none !important; } .ai-offer-menu-button { display:grid !important; } .ai-offer-mobile-nav { display:block !important; } }
+@media(max-width:1250px) { .ai-slingshot-offer { width:122px; height:74px; } }
+@media(max-width:767px) { .ai-offer-main-row { padding-inline:12px !important; gap:6px !important; } .ai-offer-main-row .ai-offer-logo { width:clamp(105px,32vw,155px); } .ai-offer-main-row .ai-offer-book { display:none !important; } .ai-offer-main-row .ai-offer-actions { gap:4px; } .ai-offer-main-row .ai-offer-actions > button { width:35px; height:35px; } .ai-slingshot-offer { width:clamp(94px,29vw,120px); height:70px; } }
+/* Existing standalone Academy/SQL headers keep their own navigation and themes. */
+.master-top-nav-inner.ai-offer-academy-host { flex-wrap:wrap !important; height:auto !important; gap:8px !important; }
+.master-top-nav-inner.ai-offer-academy-host .ai-slingshot-offer { margin-inline-start:auto; }
+.ai-offer-academy-host:not(.master-top-nav-inner):not(.sql-header-actions) { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.ai-offer-academy-host:not(.sql-header-actions) > .ai-slingshot-offer { margin-inline-start:auto; }
+.ai-offer-fallback { display:flex; justify-content:flex-end; align-items:center; padding:0 12px; }
+.sql-header-row.ai-offer-sql-row { width:min(100%,1450px); gap:8px; }
+.sql-header-row.ai-offer-sql-row .sql-header-actions { gap:6px; flex:none; }
+.sql-header-row.ai-offer-sql-row .sql-header-nav > ul > li > a,.sql-header-row.ai-offer-sql-row .sql-header-nav summary { padding-inline:8px; font-size:14px; }
+@media(min-width:1280px) { .sql-header-row.ai-offer-sql-row > .sql-logo img { width:190px; } }
+@media(max-width:767px) { .sql-header-row.ai-offer-sql-row { padding-inline:12px; gap:6px; } .sql-header-row.ai-offer-sql-row > .sql-logo img { width:clamp(105px,32vw,155px); } .sql-header-row.ai-offer-sql-row .sql-header-actions { gap:4px; } .sql-header-row.ai-offer-sql-row .sql-header-actions > .sql-book { display:none !important; } .sql-header-row.ai-offer-sql-row .sql-icon-button { width:35px; height:35px; } }
+@media(prefers-reduced-motion:reduce) { .ai-slingshot-offer { transition:none; } .ai-slingshot-offer:hover { transform:none; } }

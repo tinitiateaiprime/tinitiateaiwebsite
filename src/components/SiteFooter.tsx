@@ -1,13 +1,15 @@
 import Link from 'next/link';
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaRedditAlien, FaXTwitter, FaYoutube } from 'react-icons/fa6';
+import { FaFacebookF, FaInstagram, FaLinkedinIn, FaRedditAlien, FaWhatsapp, FaXTwitter, FaYoutube } from 'react-icons/fa6';
 import { PiEnvelopeSimpleDuotone, PiMapPinDuotone, PiPhoneDuotone } from 'react-icons/pi';
 import { paths as careerPaths } from '@/data/paths';
 import { Logo } from '@/components/Logo';
+import { contact } from '@/lib/contactInfo';
 
 const explore = [
   { href: '/request-callback', label: 'Book 2 free sessions' },
   { href: '/paths', label: 'Compare career paths' },
   { href: '/courses', label: 'Live Courses' },
+  { href: '/day1-job-programs', label: 'Day1 Job-Programs' },
   { href: '/masterclasses', label: 'Free MasterClasses' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
@@ -68,12 +70,11 @@ export function SiteFooter() {
             <li className="flex gap-3"><PiEnvelopeSimpleDuotone aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-accent" /><a href="mailto:contact@tinitiateai.com" className="break-all font-medium text-ink hover:text-accent">contact@tinitiateai.com</a></li>
             <li className="flex gap-3"><PiPhoneDuotone aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-accent" />
               <div><p><span className="font-semibold text-ink">India</span> <a href="tel:+916309123485" className="whitespace-nowrap hover:text-accent">+91 6309123485</a></p>
-                <p className="mt-1"><span className="font-semibold text-ink">USA</span> <a href="tel:+19736536870" className="whitespace-nowrap hover:text-accent">+1 (973) 653-6870</a></p>
-                <p className="mt-1 pl-[2.35rem]"><a href="tel:+12068024102" className="whitespace-nowrap hover:text-accent">+1 (206) 802-4102</a></p></div>
+                <p className="mt-1"><span className="font-semibold text-ink">US Phone Number/Whatsapp ::</span> <a href={contact.phones[1].href} className="whitespace-nowrap hover:text-accent">{contact.phones[1].label}</a> <a href={contact.usWhatsapp.href} target="_blank" rel="noopener noreferrer" aria-label="Chat on US WhatsApp" title="US WhatsApp" className="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-[#25D366] align-middle text-white transition-colors hover:bg-[#128C7E]"><FaWhatsapp aria-hidden="true" className="size-5" /></a></p></div>
             </li>
             <li className="flex gap-3"><PiMapPinDuotone aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-accent" />
               <div className="space-y-3">
-                <address className="not-italic"><span className="font-semibold text-ink">Corporate office</span><br />3rd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India</address>
+                <address className="not-italic"><span className="font-semibold text-ink">Corporate office</span><br />2nd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India</address>
                 <address className="not-italic"><span className="font-semibold text-ink">US office</span><br />1420 Valley Trl, Irving, TX 75063, USA</address>
               </div>
             </li>

@@ -2962,7 +2962,7 @@ onmessage = async ({ data }) => {
     edited = false;
     if (window.CodeMirror) {
       cm = window.CodeMirror(host, {
-        value: code, mode: 'python', theme: 'tinitiate', lineNumbers: true, indentUnit: 4, tabSize: 4,
+        value: code, mode: 'python', theme: 'TinitiateAI', lineNumbers: true, indentUnit: 4, tabSize: 4,
         matchBrackets: true, viewportMargin: Infinity, spellcheck: false, autocorrect: false, autocapitalize: false,
         extraKeys: {
           'Ctrl-Enter': runCode, 'Cmd-Enter': runCode,

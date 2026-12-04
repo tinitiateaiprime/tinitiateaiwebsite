@@ -14,7 +14,7 @@ async function saveToCosmos(item:Enquiry){
   const endpoint=process.env.COSMOS_ENDPOINT,key=process.env.COSMOS_KEY;
   if(!endpoint||!key)return false;
   const client=new CosmosClient({endpoint,key});
-  await client.database(process.env.COSMOS_DATABASE||'tinitiate').container(process.env.COSMOS_CONTAINER||'items').items.create({...item,pk:'enquiry',type:'enquiry'});
+  await client.database(process.env.COSMOS_DATABASE||'TinitiateAI').container(process.env.COSMOS_CONTAINER||'items').items.create({...item,pk:'enquiry',type:'enquiry'});
   return true;
 }
 

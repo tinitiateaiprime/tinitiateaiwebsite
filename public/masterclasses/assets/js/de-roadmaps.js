@@ -1,5 +1,5 @@
 /* =============================================================================
-   TINITIATE MASTERCLASS - Data Engineering roadmaps (home page)
+   TinitiateAI MASTERCLASS - Data Engineering roadmaps (home page)
    Six stack-specific curriculum roadmaps rendered into #de-roadmap-root using
    the same poster classes as the AI / Governance roadmaps in index.html.
    ============================================================================= */

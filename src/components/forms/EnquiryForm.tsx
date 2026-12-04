@@ -4,8 +4,9 @@ import Link from 'next/link';
 import { useState, type FormEvent } from 'react';
 import { ArrowRight, CheckCircle2, ChevronDown, Loader2 } from 'lucide-react';
 import { paths } from '@/data/paths';
+import { courses } from '@/lib/courses';
 
-const PATHS = [...paths.map(p => p.label), 'Campus or corporate training', 'Not sure yet'];
+const PATHS = [...new Set([...paths.map(p => p.label), ...courses.map(c => c.title), 'Vibe Coding', 'Campus or corporate training', 'Not sure yet'])];
 const TIMES = ['Morning (9 am – 12 pm)', 'Afternoon (12 pm – 4 pm)', 'Evening (4 pm – 8 pm)', 'Weekend'];
 
 const field = 'mt-1.5 block h-12 w-full rounded-xl border border-neutral-300 bg-surface px-4 text-[15px] text-ink outline-none transition placeholder:text-neutral-400 focus:border-accent focus:ring-4 focus:ring-accent/15';

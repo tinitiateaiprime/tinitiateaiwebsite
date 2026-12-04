@@ -1,0 +1,44 @@
+[
+  {
+    "id": "foundational",
+    "label": "Foundational",
+    "color": "#0ea5e9",
+    "description": "Build the foundations behind every engineering career.",
+    "logo": "python"
+  },
+  {
+    "id": "ai",
+    "label": "AI",
+    "color": "#a855f7",
+    "description": "From foundation models to multi-agent systems.",
+    "logo": "openai"
+  },
+  {
+    "id": "data",
+    "label": "Data Engineering",
+    "color": "#0284c7",
+    "description": "Design pipelines, analytical systems and modern data platforms.",
+    "logo": "spark"
+  },
+  {
+    "id": "governance",
+    "label": "Data Governance",
+    "color": "#059669",
+    "description": "Make data discoverable, trustworthy and governed.",
+    "logo": "databricks"
+  },
+  {
+    "id": "full-stack",
+    "label": "Full Stack",
+    "color": "#f43f5e",
+    "description": "Connect frontends, APIs, databases and enterprise architecture.",
+    "logo": "react"
+  },
+  {
+    "id": "vibe-coding",
+    "label": "Vibe Coding",
+    "color": "#d946ef",
+    "description": "AI-assisted coding and rapid prototyping.",
+    "logo": "cursor"
+  }
+]

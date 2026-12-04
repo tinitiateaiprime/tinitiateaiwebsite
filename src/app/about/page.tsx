@@ -42,7 +42,7 @@ export default function AboutPage() {
         <div>
           <h1 className="isolate text-[2.7rem] font-semibold leading-[1.04] tracking-[-0.045em] text-ink sm:text-6xl">
             <BrandMark className="mr-[0.3em] inline-block h-[0.6em] w-auto -translate-y-[0.05em] align-baseline drop-shadow-[0_0_0.6px_rgb(10_10_11/0.45)]" />
-            About <Highlight>Tinitiate</Highlight>
+            About <Highlight>TinitiateAI</Highlight>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-neutral-600 sm:text-xl sm:leading-9">Practical IT training, project mentoring, and technology consulting for learners, professionals, and growing teams.</p>
           <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">

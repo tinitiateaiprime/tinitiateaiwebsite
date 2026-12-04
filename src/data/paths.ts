@@ -31,7 +31,7 @@ export const paths: CareerPath[] = [
     learn: ['Prompt engineering for reliable, structured answers', 'RAG over your own documents with vector databases', 'OpenAI, Claude and Gemini APIs in Python', 'Evaluate outputs and add guardrails', 'Ship AI apps behind a FastAPI backend'],
     tools: [{ name: 'Python', icon: 'python' }, { name: 'OpenAI', icon: 'openai' }, { name: 'Claude', icon: 'claude' }, { name: 'LangChain', icon: 'langchain' }, { name: 'Hugging Face', icon: 'huggingface' }, { name: 'Pinecone', icon: 'pinecone' }],
     roles: ['AI Engineer', 'AI Developer', 'Prompt Engineer', 'ML Engineer'],
-    courses: ['Python', 'gpt-beginner-course', 'langchain-beginner-course', 'huggingface-beginner-course', 'fastapi-beginner-course'],
+    courses: ['Python', 'ai-masterclass', 'google-gemini-sdk', 'claude-sdk', 'python-fastapi'],
     freeLesson: { label: 'AI MasterClass', href: '/masterclasses/ai/index.html' },
   },
   {
@@ -41,17 +41,17 @@ export const paths: CareerPath[] = [
     learn: ['Design agents with LangChain and LangGraph', 'Connect tools and data through MCP', 'Run multi-agent teams with CrewAI', 'Add memory, guardrails and monitoring', 'Deploy agent apps your team can trust'],
     tools: [{ name: 'LangGraph', icon: 'langgraph' }, { name: 'CrewAI', icon: 'crewai-icon' }, { name: 'MCP', icon: 'mcp' }, { name: 'Claude', icon: 'claude' }, { name: 'Gemini', icon: 'google-gemini-icon' }, { name: 'Langfuse', icon: 'langfuse' }],
     roles: ['Agentic App Developer', 'AI Engineer', 'LLM App Developer', 'AI Automation Engineer'],
-    courses: ['Python', 'gpt-beginner-course', 'langchain-beginner-course', 'fastapi-beginner-course', 'docker-beginner-course'],
+    courses: ['Python', 'agentic-development', 'langgraph', 'crewai', 'aws-strands', 'claude-sdk'],
     freeLesson: { label: 'Agentic Development MasterClass', href: '/masterclasses/agentic-development/index.html' },
   },
   {
     id: 'cloud-engineer', label: 'Cloud Engineer', note: 'AWS · Azure', accent: '#0284c7',
     pitch: 'Deploy, scale and secure applications on AWS and Azure.',
     forWho: 'Beginners, support engineers and developers moving into cloud and DevOps.',
-    learn: ['Navigate AWS and Azure with confidence', 'Set up compute, storage and networking', 'Build serverless apps with Lambda and Functions', 'Automate infrastructure with Terraform', 'Containers, CI/CD, monitoring and cost control'],
+    learn: ['Understand APIs and distributed application architecture', 'Explore AWS and Azure AI platforms', 'Explore AWS and Azure data engineering workflows', 'Connect cloud services to application and data systems'],
     tools: [{ name: 'AWS', icon: 'aws' }, { name: 'Azure', icon: 'azure' }, { name: 'Terraform', icon: 'terraform' }, { name: 'Docker', icon: 'docker' }, { name: 'Linux', icon: 'linux' }, { name: 'GitHub Actions', icon: 'github-actions' }],
     roles: ['Cloud Engineer', 'DevOps Engineer', 'Cloud Developer', 'Cloud Support Associate'],
-    courses: ['linux-beginner-course', 'aws-beginner-course', 'microsoft-azure-beginner-course', 'docker-beginner-course', 'kubernetes-beginner-course', 'terraform-infrastructure-as-code-course', 'aws-devops-program'],
+    courses: ['foundational-masterclass', 'apis', 'microservices', 'aws-bedrock', 'azure-foundry', 'aws-data-engineering', 'azure-data-engineering'],
     freeLesson: { label: 'AWS Bedrock MasterClass', href: '/masterclasses/ai/aws-bedrock/index.html' },
   },
   {
@@ -61,7 +61,7 @@ export const paths: CareerPath[] = [
     learn: ['SQL and Python for data work', 'Batch ETL with Spark and PySpark', 'Lakehouses on Databricks and Snowflake', 'Orchestration with Airflow, streaming with Kafka', 'Catalog, lineage and access policies (data governance)'],
     tools: [{ name: 'Spark', icon: 'spark' }, { name: 'Databricks', icon: 'databricks' }, { name: 'Snowflake', icon: 'snowflake' }, { name: 'Airflow', icon: 'airflow' }, { name: 'Kafka', icon: 'kafka' }, { name: 'dbt', icon: 'dbt' }],
     roles: ['Data Engineer', 'Data Platform Engineer', 'ETL Developer', 'Data Governance Analyst'],
-    courses: ['sql-language-course', 'Python', 'apache-spark-beginner-course', 'aws-data-engineering', 'azure-data-engineering', 'snowflake-data-engineering', 'apache-airflow-workflow-orchestration-course', 'apache-kafka-streaming-course'],
+    courses: ['sql-language-course', 'Python', 'data-engineering-masterclass', 'pyspark', 'databricks', 'aws-data-engineering', 'azure-data-engineering', 'snowflake-data-engineering', 'data-governance-masterclass'],
     freeLesson: { label: 'Data Engineering MasterClass', href: '/masterclasses/data-engineering/index.html' },
   },
   {
@@ -71,7 +71,7 @@ export const paths: CareerPath[] = [
     learn: ['Build interfaces with React and Next.js', 'Create APIs with Java Spring Boot, Node.js or Python', 'Model data in PostgreSQL and MongoDB', 'Authentication, testing and CI/CD', 'Deploy a capstone app you can demo in interviews'],
     tools: [{ name: 'React', icon: 'react' }, { name: 'Node.js', icon: 'nodejs' }, { name: 'Java', icon: 'java' }, { name: 'FastAPI', icon: 'fastapi' }, { name: 'PostgreSQL', icon: 'postgresql' }, { name: 'Git', icon: 'git' }],
     roles: ['Full Stack Developer', 'Java Full Stack Developer', 'Frontend Developer', 'Backend Developer'],
-    courses: ['java-full-stack-development', 'javascript-language-course', 'react-web-development', 'nextjs-web-development', 'nodejs-beginner-course', 'spring-boot-beginner-to-professional', 'postgresql-course'],
+    courses: ['foundational-masterclass', 'apis', 'authentication', 'microservices', 'full-stack-masterclass', 'nodejs-react-nextjs', 'java-full-stack-development', 'python-fastapi', 'dotnet-csharp'],
     freeLesson: { label: 'Full Stack MasterClass', href: '/masterclasses/full-stack/index.html' },
   },
 ];

@@ -1,5 +1,5 @@
 /* =============================================================================
-   TINITIATE MASTERCLASS ACADEMY - UNIFIED GLOBAL INTERACTIVITY
+   TinitiateAI MASTERCLASS ACADEMY - UNIFIED GLOBAL INTERACTIVITY
    MasterClass & Demo Dropdowns, In-Page Scrollspy, and Theme Synchronization
    ============================================================================= */
 

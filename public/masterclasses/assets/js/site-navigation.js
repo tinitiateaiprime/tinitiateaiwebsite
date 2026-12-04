@@ -9,6 +9,16 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   document.querySelectorAll('.master-brand-wrap').forEach(function (link) { link.href = '/'; link.setAttribute('aria-label', 'Tinitiate AI homepage'); });
   document.querySelectorAll('.master-menu-links > a').forEach(function (link) { if (link.textContent.trim() === 'Home') { link.href = '/'; link.title = 'Main website home'; } });
+  // Keep the new website program accessible from Academy navigation.
+  var menu = document.querySelector('.master-menu-links');
+  var target = menu || strip;
+  if (target && !target.querySelector('[data-day1-job-programs]')) {
+    var job = document.createElement('a');
+    job.href = '/day1-job-programs'; job.textContent = 'Day1 Job-Programs';
+    job.setAttribute('data-day1-job-programs', 'true');
+    if (menu) { job.className = 'master-nav-btn'; var first = menu.querySelector('a'); if (first) first.after(job); else menu.prepend(job); }
+    else { job.style.cssText = 'color:#fff;text-decoration:none'; target.appendChild(job); }
+  }
   // Domain demos are tab panels: reveal the destination before following its link.
   function revealPanel(hash) {
     if (hash.indexOf('#pane-') !== 0) return;

@@ -5,12 +5,12 @@ import { categories, courseCategory } from '@/lib/courseDetails';
 import { toolIcon } from '@/data/paths';
 
 const look: Record<string, { icons: string[]; bg: string }> = {
-  ai: { icons: ['openai', 'claude', 'huggingface'], bg: 'from-violet-500/15 to-fuchsia-500/10' },
+  foundational: { icons: ['python', 'postgresql', 'git'], bg: 'from-sky-500/15 to-blue-500/10' },
+  ai: { icons: ['openai', 'claude', 'langgraph'], bg: 'from-violet-500/15 to-fuchsia-500/10' },
   data: { icons: ['spark', 'databricks', 'snowflake'], bg: 'from-teal-500/15 to-cyan-500/10' },
-  cloud: { icons: ['aws', 'azure', 'docker'], bg: 'from-sky-500/15 to-blue-500/10' },
-  web: { icons: ['react', 'nodejs', 'java'], bg: 'from-orange-500/15 to-pink-500/10' },
-  'data-bi': { icons: ['postgresql', 'mysql', 'power-bi'], bg: 'from-amber-500/15 to-red-500/10' },
-  programming: { icons: ['python', 'java', 'git'], bg: 'from-indigo-500/15 to-blue-500/10' },
+  governance: { icons: ['apache', 'databricks', 'azure'], bg: 'from-emerald-500/15 to-teal-500/10' },
+  'full-stack': { icons: ['react', 'nodejs', 'java'], bg: 'from-orange-500/15 to-pink-500/10' },
+  'vibe-coding': { icons: ['cursor', 'vscode', 'openai'], bg: 'from-fuchsia-500/15 to-violet-500/10' },
 };
 
 /** "Browse by domain": each tile opens the course list filtered to that category. */
@@ -26,7 +26,7 @@ export function DomainsSection() {
         {categories.map(cat => {
           const { icons, bg } = look[cat.id];
           return <li key={cat.id}>
-            <Link href={`/courses?category=${cat.id}`} className={`group flex items-center gap-5 rounded-[20px] border border-neutral-200 bg-gradient-to-br ${bg} p-5 transition-[box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_50px_-32px_rgb(10_10_11/0.5)]`}>
+            <Link href={`/courses/domain/${cat.id}`} className={`group flex items-center gap-5 rounded-[20px] border border-neutral-200 bg-gradient-to-br ${bg} p-5 transition-[box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:shadow-[0_24px_50px_-32px_rgb(10_10_11/0.5)]`}>
               <span className="light-island grid size-16 shrink-0 grid-cols-2 place-items-center gap-0.5 rounded-2xl bg-white p-2 shadow-sm">
                 {icons.map((ic, i) => (
                   // eslint-disable-next-line @next/next/no-img-element -- tiny local SVG logos
@@ -35,7 +35,7 @@ export function DomainsSection() {
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block text-lg font-bold text-ink group-hover:text-accent">{cat.label}</span>
-                <span className="block text-sm text-neutral-500">{count(cat.id)} courses</span>
+                <span className="block text-sm text-neutral-500">{cat.id === 'vibe-coding' ? 'Coming soon' : `${count(cat.id)} tracks`}</span>
               </span>
               <ArrowUpRight aria-hidden="true" className="size-5 shrink-0 text-neutral-400 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-accent" />
             </Link>

@@ -5,7 +5,7 @@ import { paths } from '@/data/paths';
 /** Only figures the site already states elsewhere: years of experience (Services page), course and path counts (the data). */
 const stats = [
   { value: '15+', label: 'Years of industry experience' },
-  { value: `${Math.floor(courses.length / 10) * 10}+`, label: 'Live, mentor-led courses' },
+  { value: `${courses.length}`, label: 'Live, mentor-led courses' },
   { value: String(paths.length), label: 'Career paths to a job role' },
   { value: '2', label: 'Free sessions before you pay' },
 ];

@@ -1,4 +1,4 @@
-// "Why Tinitiate" slideshow on the home page.
+// "Why TinitiateAI" slideshow on the home page.
 // Markup: #whySlidesTrack > .why-slide, tabs in #whySlidesTabs, arrows #whySlidesPrev / #whySlidesNext.
 // Auto-advances; pauses on hover, focus, or when the tab is hidden. Supports
 // arrow keys and swipe. Styles: assets/css/why-slides.css

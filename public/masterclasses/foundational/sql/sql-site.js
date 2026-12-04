@@ -6,11 +6,10 @@
   const whatsapp = 'https://wa.me/916309123485';
   const phones = [
     ['India', '+91 6309123485', '+916309123485'],
-    ['USA', '+1 (973) 653-6870', '+19736536870'],
-    ['', '+1 (206) 802-4102', '+12068024102'],
+    ['US Phone Number/Whatsapp ::', '(+1) 214-830-5043', '+12148305043'],
   ];
   const navigation = [
-    ['/courses', 'Live Courses'], ['/masterclasses', 'Free MasterClasses'],
+    ['/courses', 'Live Courses'], ['/day1-job-programs', 'Day1 Job-Programs'], ['/masterclasses', 'Free MasterClasses'],
     ['/about', 'About'], ['/contact', 'Contact'],
   ];
   const paths = [
@@ -59,6 +58,7 @@
   const book = '<a href="' + request + '" class="sql-book">Book 2 free sessions</a>';
   const phone = ([region, label, number]) => '<a href="tel:' + number + '">' + label + '</a>';
   const chat = '<a class="sql-chat" href="' + whatsapp + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>';
+  const usChat = '<a class="sql-chat" href="https://wa.me/12148305043" target="_blank" rel="noopener noreferrer" aria-label="Chat on US WhatsApp">US WhatsApp</a>';
   const pathsMenu = paths.map(([id, label, note, tech]) =>
     '<li><a href="/paths/' + id + '"><img src="/masterclasses/assets/icons/tech/' + tech + '.svg" alt="" width="22" height="22">' +
     '<span><strong>' + label + '</strong><small>' + note + '</small></span></a></li>').join('');
@@ -68,7 +68,7 @@
   document.getElementById('sql-site-header').innerHTML =
     '<div class="sql-contact-strip"><div class="sql-site-width">' +
     '<a href="' + request + '">' + icon('sparkles') + ' New weekday &amp; weekend batches open <strong>First 2 sessions free</strong></a>' +
-    '<div>' + phones.slice(0, 2).map(number => icon('phone') + phone(number)).join('') +
+    '<div>' + phones.map(number => icon('phone') + (number[2] === '+12148305043' ? number[0] + ' ' : '') + phone(number)).join('') + usChat +
     icon('mail') + '<a href="mailto:' + email + '">' + email + '</a>' + chat + '</div></div></div>' +
     '<header class="sql-header">' +
     '<a class="sql-skip" href="#main-content">Skip to content</a>' +
@@ -78,7 +78,7 @@
     '<div class="sql-dropdown-panel"><p class="sql-kicker">Choose the job you want</p><ul>' + pathsMenu +
     '<li><a class="sql-compare" href="/paths">Compare all paths ' + icon('arrow-right') + '</a></li></ul>' +
     '<p class="sql-path-help">Not sure? <a href="' + request + '?course=Not%20sure%20yet">A mentor will help you choose</a> on a free call.</p></div></details></li>' +
-    links + '</ul><div class="sql-mobile-actions">' + book + chat + '</div></nav>' +
+    links + '</ul><div class="sql-mobile-actions">' + book + chat + '<div>' + phones[1][0] + ' ' + phone(phones[1]) + '</div>' + usChat + '</div></nav>' +
     '<div class="sql-header-actions">' +
     '<button class="sql-icon-button" id="sql-theme" type="button" aria-label="Switch theme">' +
     '<span class="sql-moon">' + icon('moon') + '</span><span class="sql-sun">' + icon('sun') + '</span></button>' +
@@ -98,7 +98,7 @@
   const socialLinks = socials.map(([url, label, symbol]) => '<li><a href="' + url +
     '" target="_blank" rel="noopener noreferrer" aria-label="Tinitiate AI Solutions on ' + label + '" title="' + label + '">' +
     socialIcon(symbol) + '</a></li>').join('');
-  const office = '<address><strong>Corporate office</strong><br>3rd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India</address>' +
+  const office = '<address><strong>Corporate office</strong><br>2nd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060, India</address>' +
     '<address><strong>US office</strong><br>1420 Valley Trl, Irving, TX 75063, USA</address>';
   document.getElementById('sql-site-footer').innerHTML =
     '<footer class="sql-footer"><div class="sql-site-width sql-footer-grid">' +
@@ -108,7 +108,7 @@
     '<nav aria-label="Career paths"><h2>Career paths</h2><ul>' + list(paths.map(([key, label]) => ['/paths/' + key, label])) + '</ul></nav>' +
     '<div class="sql-footer-contact"><h2>Contact &amp; office</h2><ul>' +
     '<li>' + icon('mail') + '<a href="mailto:' + email + '">' + email + '</a></li>' +
-    '<li>' + icon('phone') + '<div>' + phones.map(entry => '<div><strong>' + entry[0] + '</strong> ' + phone(entry) + '</div>').join('') + '</div></li>' +
+    '<li>' + icon('phone') + '<div>' + phones.map(entry => '<div><strong>' + entry[0] + '</strong> ' + phone(entry) + (entry[2] === '+12148305043' ? ' ' + usChat : '') + '</div>').join('') + '</div></li>' +
     '<li>' + icon('map-pin') + '<div>' + office + '</div></li></ul></div></div>' +
     '<div class="sql-footer-base"><div class="sql-site-width"><p>© ' + new Date().getFullYear() + ' Tinitiate AI Solutions. All rights reserved.</p>' +
     '<nav aria-label="Policies"><ul>' + list(policies) + '</ul></nav></div></div></footer>';
@@ -162,7 +162,7 @@
       toggle.focus();
     }
   });
-  matchMedia('(min-width: 1024px)').addEventListener('change', () => setMenu(false));
+  matchMedia('(min-width: 1280px)').addEventListener('change', () => setMenu(false));
   addEventListener('pageshow', () => {
     setMenu(false);
     dropdowns.forEach(menu => { menu.open = false; });
