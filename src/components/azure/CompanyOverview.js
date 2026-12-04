@@ -13,7 +13,7 @@ export default function CompanyOverview() {
         Trusted IT Experts
       </span>
       <h1 className="text-4xl sm:text-5xl font-extrabold text-white leading-tight mb-6 tracking-tight">
-        TinitiateAI Technologies 
+        TinitiateAI Technologies
       </h1>
       <p className="text-base sm:text-lg text-white mb-6 max-w-xl">
          Empowering individuals and businesses through innovative IT training and development services.
