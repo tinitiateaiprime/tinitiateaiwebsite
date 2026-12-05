@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import type { IconType } from 'react-icons';
-import { PiChalkboardTeacherDuotone, PiCompassDuotone, PiEnvelopeSimpleDuotone, PiPhoneCallDuotone, PiPhoneDuotone, PiWhatsappLogoDuotone } from 'react-icons/pi';
+import { PiChalkboardTeacherDuotone, PiCompassDuotone, PiPhoneCallDuotone } from 'react-icons/pi';
+import { SiWhatsapp } from 'react-icons/si';
+import { FaPhoneAlt, FaEnvelope } from 'react-icons/fa';
 import { BrandMark, Highlight } from '@/components/home/SectionHeading';
 import { EnquiryForm } from '@/components/forms/EnquiryForm';
 import { contact } from '@/lib/contactInfo';
@@ -21,6 +23,15 @@ export default async function CallbackPage({ searchParams }: { searchParams: Pro
   const raw = params.course ?? params.service;
   const course = (typeof raw === 'string' ? raw : '').trim().slice(0, 120);
 
+  const contactActions = <div className="border-t border-neutral-200 pt-3">
+    <h2 className="text-center text-[12px] font-semibold uppercase tracking-[0.12em] text-neutral-400">Prefer to reach us now?</h2>
+    <div className="mt-2 flex flex-wrap gap-2">
+      <a href={contact.whatsapp.href} target="_blank" rel="noopener noreferrer" className="flex min-w-[7.5rem] flex-1 items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-surface px-3 py-3 text-sm font-semibold text-ink transition hover:border-emerald-500 hover:text-emerald-600"><SiWhatsapp aria-hidden="true" className="size-5 shrink-0" style={{ color: '#25D366' }} />WhatsApp</a>
+      <a href={contact.phones[0].href} className="flex min-w-[7.5rem] flex-1 items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-surface px-3 py-3 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent"><FaPhoneAlt aria-hidden="true" className="size-5 shrink-0" style={{ color: '#304DEB' }} />Call us</a>
+      <a href={`mailto:${contact.email}`} className="flex min-w-[7.5rem] flex-1 items-center justify-center gap-2 rounded-xl border border-neutral-200 bg-surface px-3 py-3 text-sm font-semibold text-ink transition hover:border-accent hover:text-accent"><FaEnvelope aria-hidden="true" className="size-5 shrink-0" style={{ color: '#304DEB' }} />Email</a>
+    </div>
+  </div>;
+
   return <section className="bg-subtle">
     <div className="mx-auto grid max-w-7xl gap-12 px-4 pb-14 pt-8 sm:px-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:grid-rows-[auto_1fr] lg:gap-x-14 lg:gap-y-0 lg:pb-16 lg:pt-12">
       <div className="lg:col-start-1 lg:row-start-1">
@@ -39,7 +50,7 @@ export default async function CallbackPage({ searchParams }: { searchParams: Pro
         <div className="rounded-[18px] border border-neutral-200 bg-surface p-6 shadow-[0_1px_2px_rgb(10_10_11/0.05)] sm:p-8">
           <h2 className="text-2xl font-semibold tracking-[-0.03em] text-ink">Your details</h2>
           <p className="mt-1.5 text-[15px] text-neutral-500">Takes under a minute. We reply within 24 hours.</p>
-          <div className="mt-6"><EnquiryForm course={course} source="request a callback page" submitLabel="Book my free sessions" messageLabel="Anything we should know" messagePlaceholder="Your background, goal or questions" /></div>
+          <div className="mt-6"><EnquiryForm course={course} source="request a callback page" submitLabel="Book my free sessions" messageLabel="Anything we should know" messagePlaceholder="Your background, goal or questions" contactActions={contactActions} /></div>
         </div>
       </div>
 
@@ -52,13 +63,6 @@ export default async function CallbackPage({ searchParams }: { searchParams: Pro
             <div><p className="text-[13px] font-semibold text-accent">Step {i + 1}</p><p className="text-lg font-semibold tracking-[-0.01em] text-ink">{title}</p><p className="mt-1 text-[15px] leading-6 text-neutral-500">{text}</p></div>
           </li>)}
         </ol>
-
-        <h2 className="mt-10 text-[13px] font-semibold uppercase tracking-[0.12em] text-neutral-400">Prefer to reach us now?</h2>
-        <div className="mt-4 grid gap-3 sm:grid-cols-3">
-          <a href={contact.whatsapp.href} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-surface px-3 py-3.5 text-[15px] font-semibold text-ink transition hover:border-emerald-500 hover:text-emerald-600"><PiWhatsappLogoDuotone aria-hidden="true" className="size-5" />WhatsApp</a>
-          <a href={contact.phones[0].href} className="flex items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-surface px-3 py-3.5 text-[15px] font-semibold text-ink transition hover:border-accent hover:text-accent"><PiPhoneDuotone aria-hidden="true" className="size-5" />Call us</a>
-          <a href={`mailto:${contact.email}`} className="flex items-center justify-center gap-2 rounded-2xl border border-neutral-200 bg-surface px-3 py-3.5 text-[15px] font-semibold text-ink transition hover:border-accent hover:text-accent"><PiEnvelopeSimpleDuotone aria-hidden="true" className="size-5" />Email</a>
-        </div>
       </div>
 
     </div>

@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, type FormEvent } from 'react';
+import { useState, type FormEvent, type ReactNode } from 'react';
 import { ArrowRight, CheckCircle2, ChevronDown, Loader2 } from 'lucide-react';
 import { paths } from '@/data/paths';
 import { courses } from '@/lib/courses';
@@ -26,7 +26,7 @@ function Select({ name, placeholder, options, defaultValue, required = true }: {
  * The one enquiry form used across the site (homepage FAQ, Contact, Request
  * Callback). Posts to /api/request-callback, which emails contact@tinitiateai.com.
  */
-export function EnquiryForm({ course = '', source, submitLabel = 'Send message', messageLabel = 'Your question', messagePlaceholder = 'Ask us anything' }: {
+export function EnquiryForm({ course = '', source, submitLabel = 'Send message', messageLabel = 'Your question', messagePlaceholder = 'Ask us anything', contactActions }: {
   /** Pre-selected course or topic, e.g. from ?course= in the URL. */
   course?: string;
   /** Where the enquiry came from; added to the email when the visitor leaves no message. */
@@ -34,6 +34,8 @@ export function EnquiryForm({ course = '', source, submitLabel = 'Send message',
   submitLabel?: string;
   messageLabel?: string;
   messagePlaceholder?: string;
+  /** Optional contact buttons shown above the privacy notice. */
+  contactActions?: ReactNode;
 }) {
   const [status, setStatus] = useState<'idle' | 'sending' | 'done' | 'error'>('idle');
   const [error, setError] = useState('');
@@ -80,6 +82,7 @@ export function EnquiryForm({ course = '', source, submitLabel = 'Send message',
       {status === 'sending' ? <><Loader2 aria-hidden="true" className="size-4 animate-spin" />Sending…</> : <>{submitLabel}<ArrowRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-0.5" /></>}
     </button>
     {status === 'error' && <p role="alert" className="rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700">{error}</p>}
+    {contactActions}
     <p className="text-center text-[13px] text-neutral-500">We&apos;ll only use your details to contact you. <Link href="/privacy-policy" className="underline underline-offset-2 hover:text-ink">Privacy policy</Link></p>
   </form>;
 }
