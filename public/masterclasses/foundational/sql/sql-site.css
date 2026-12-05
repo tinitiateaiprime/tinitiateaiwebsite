@@ -187,6 +187,6 @@
   .sql-header-nav > ul > li > a, .sql-header-nav summary { padding-inline: 14px; }
 }
 
-/* Day1 Job-Programs: compact desktop navigation */
+/* Job-Ready Guarantee Tracks: compact desktop navigation */
 @media (min-width:1280px) { .sql-header-row > .sql-logo img { width:190px; } .sql-header-nav > ul > li > a, .sql-header-nav summary { padding-inline:8px; font-size:14px; } }
 @media (min-width:1536px) { .sql-header-row > .sql-logo img { width:230px; } }

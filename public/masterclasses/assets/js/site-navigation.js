@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var target = menu || strip;
   if (target && !target.querySelector('[data-day1-job-programs]')) {
     var job = document.createElement('a');
-    job.href = '/day1-job-programs'; job.textContent = 'Day1 Job-Programs';
+    job.href = '/day1-job-programs'; job.textContent = 'Job-Ready Guarantee Tracks';
     job.setAttribute('data-day1-job-programs', 'true');
     if (menu) { job.className = 'master-nav-btn'; var first = menu.querySelector('a'); if (first) first.after(job); else menu.prepend(job); }
     else { job.style.cssText = 'color:#fff;text-decoration:none'; target.appendChild(job); }
