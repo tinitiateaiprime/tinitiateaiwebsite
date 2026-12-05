@@ -6,10 +6,10 @@
   const whatsapp = 'https://wa.me/916309123485';
   const phones = [
     ['India', '+91 6309123485', '+916309123485'],
-    ['US Phone Number/Whatsapp ::', '(+1) 214-830-5043', '+12148305043'],
+    ['US Phone Number/Whatsapp ::', '+1 214 830 5043', '+12148305043'],
   ];
   const navigation = [
-    ['/courses', 'Live Courses'], ['/day1-job-programs', 'Day1 Job-Programs'], ['/masterclasses', 'Free MasterClasses'],
+    ['/courses', 'Live Courses'], ['/day1-job-programs', 'Job-Ready Guarantee Tracks'], ['/masterclasses', 'Free MasterClasses'],
     ['/about', 'About'], ['/contact', 'Contact'],
   ];
   const paths = [

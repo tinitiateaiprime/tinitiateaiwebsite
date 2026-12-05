@@ -8,7 +8,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "vscode",
+    "logo": "academy-foundations",
     "masterclassHref": "/masterclasses/foundational/index.html",
     "focus": [
       "Programming foundations",
@@ -29,7 +29,8 @@
         "title": "Software architecture",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/foundational-masterclass.webp"
   },
   {
     "slug": "Python",
@@ -119,7 +120,7 @@
         "topics": []
       }
     ],
-    "image": "/media/Python-logo.png"
+    "image": "/images/course-artwork/python.webp"
   },
   {
     "slug": "sql-language-course",
@@ -130,7 +131,7 @@
     "duration": "Schedule on request",
     "featured": true,
     "domain": "foundational",
-    "logo": "postgresql",
+    "logo": "academy-sql",
     "masterclassHref": "/masterclasses/foundational/sql/index.html",
     "focus": [
       "Database and schema basics",
@@ -216,7 +217,8 @@
         "title": "Joins, CTEs and analytical functions",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/sql-language-course.webp"
   },
   {
     "slug": "data-structures",
@@ -227,7 +229,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "python",
+    "logo": "academy-tree",
     "masterclassHref": "/masterclasses/foundational/data-structures/index.html",
     "focus": [
       "Data structures",
@@ -248,7 +250,8 @@
         "title": "Complexity",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/data-structures.webp"
   },
   {
     "slug": "authentication",
@@ -259,7 +262,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "azure-entra",
+    "logo": "academy-security",
     "masterclassHref": "/masterclasses/foundational/authentication/index.html",
     "focus": [
       "OAuth",
@@ -280,7 +283,8 @@
         "title": "Access control",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/authentication.webp"
   },
   {
     "slug": "apis",
@@ -291,7 +295,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "openapi",
+    "logo": "academy-api",
     "masterclassHref": "/masterclasses/foundational/apis/index.html",
     "focus": [
       "REST",
@@ -312,7 +316,8 @@
         "title": "gRPC",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/apis.webp"
   },
   {
     "slug": "microservices",
@@ -323,7 +328,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "docker",
+    "logo": "academy-services",
     "masterclassHref": "/masterclasses/foundational/microservices/index.html",
     "focus": [
       "Service boundaries",
@@ -344,7 +349,8 @@
         "title": "Event-driven communication",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/microservices.webp"
   },
   {
     "slug": "oop",
@@ -355,7 +361,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "java",
+    "logo": "academy-classes",
     "masterclassHref": "/masterclasses/foundational/oop/index.html",
     "focus": [
       "Objects and classes",
@@ -376,7 +382,8 @@
         "title": "SOLID principles",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/oop.webp"
   },
   {
     "slug": "design-patterns",
@@ -387,7 +394,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "foundational",
-    "logo": "vscode",
+    "logo": "academy-patterns",
     "masterclassHref": "/masterclasses/foundational/design-patterns/index.html",
     "focus": [
       "Design patterns",
@@ -408,7 +415,8 @@
         "title": "Pattern selection",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/design-patterns.webp"
   },
   {
     "slug": "ai-masterclass",
@@ -419,7 +427,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "ai",
-    "logo": "openai",
+    "logo": "academy-ai",
     "masterclassHref": "/masterclasses/ai/index.html",
     "focus": [
       "Foundation models",
@@ -441,7 +449,7 @@
         "topics": []
       }
     ],
-    "image": "/media/Generative-AI-Eng-LLMs.png"
+    "image": "/images/course-artwork/ai-masterclass.webp"
   },
   {
     "slug": "agentic-development",
@@ -452,7 +460,7 @@
     "duration": "Schedule on request",
     "featured": true,
     "domain": "ai",
-    "logo": "mcp",
+    "logo": "academy-agents",
     "masterclassHref": "/masterclasses/agentic-development/index.html",
     "focus": [
       "AI agents",
@@ -474,7 +482,7 @@
         "topics": []
       }
     ],
-    "image": "/media/Prompt-Eng-AI-Agents.png"
+    "image": "/images/course-artwork/agentic-development.webp"
   },
   {
     "slug": "langgraph",
@@ -506,7 +514,8 @@
         "title": "Guardrails",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/langgraph.webp"
   },
   {
     "slug": "crewai",
@@ -538,7 +547,8 @@
         "title": "Task orchestration",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/crewai.webp"
   },
   {
     "slug": "aws-bedrock",
@@ -570,7 +580,8 @@
         "title": "Agent workflows",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/aws-bedrock.webp"
   },
   {
     "slug": "aws-strands",
@@ -581,7 +592,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "ai",
-    "logo": "aws",
+    "logo": "academy-agents",
     "masterclassHref": "/masterclasses/ai/aws-strands/index.html",
     "focus": [
       "Agent development",
@@ -602,7 +613,8 @@
         "title": "Tool integration",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/aws-strands.webp"
   },
   {
     "slug": "azure-foundry",
@@ -634,7 +646,8 @@
         "title": "Azure AI workflows",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/azure-foundry.webp"
   },
   {
     "slug": "claude-sdk",
@@ -666,7 +679,8 @@
         "title": "MCP and agents",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/claude-sdk.webp"
   },
   {
     "slug": "google-gemini-sdk",
@@ -698,7 +712,8 @@
         "title": "Agent workflows",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/google-gemini-sdk.webp"
   },
   {
     "slug": "data-engineering-masterclass",
@@ -709,7 +724,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "data",
-    "logo": "airflow",
+    "logo": "academy-pipeline",
     "masterclassHref": "/masterclasses/data-engineering/index.html",
     "focus": [
       "Data lakes and warehouses",
@@ -767,7 +782,8 @@
         "title": "Lakehouse, mesh and fabric",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/data-engineering-masterclass.webp"
   },
   {
     "slug": "pyspark",
@@ -840,7 +856,8 @@
         "title": "Shuffle and partitioning",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/pyspark.webp"
   },
   {
     "slug": "databricks",
@@ -872,7 +889,8 @@
         "title": "Unity Catalog",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/databricks.webp"
   },
   {
     "slug": "aws-data-engineering",
@@ -904,7 +922,8 @@
         "title": "Redshift",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/aws-data-engineering.webp"
   },
   {
     "slug": "snowflake-data-engineering",
@@ -957,7 +976,8 @@
         "title": "Warehouses",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/snowflake-data-engineering.webp"
   },
   {
     "slug": "azure-data-engineering",
@@ -989,7 +1009,8 @@
         "title": "Databricks and Fabric",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/azure-data-engineering.webp"
   },
   {
     "slug": "on-prem-pandas-polars",
@@ -1000,7 +1021,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "data",
-    "logo": "pandas",
+    "logo": "academy-analytics",
     "masterclassHref": "/masterclasses/data-engineering/onprem-pandas-polars-sql/index.html",
     "focus": [
       "Pandas",
@@ -1021,7 +1042,8 @@
         "title": "Local SQL analytics",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/on-prem-pandas-polars.webp"
   },
   {
     "slug": "duckdb",
@@ -1053,7 +1075,8 @@
         "title": "Local SQL",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/duckdb.webp"
   },
   {
     "slug": "data-governance-masterclass",
@@ -1064,7 +1087,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "governance",
-    "logo": "azure",
+    "logo": "academy-governance",
     "masterclassHref": "/masterclasses/data-governence/index.html",
     "focus": [
       "Data maps",
@@ -1085,7 +1108,8 @@
         "title": "Stewardship policies",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/data-governance-masterclass.webp"
   },
   {
     "slug": "apache-atlas",
@@ -1096,7 +1120,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "governance",
-    "logo": "apache",
+    "logo": "academy-catalog",
     "masterclassHref": "/masterclasses/data-governence/atlas/index.html",
     "focus": [
       "Metadata management",
@@ -1117,7 +1141,8 @@
         "title": "Lineage",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/apache-atlas.webp"
   },
   {
     "slug": "unity-catalog",
@@ -1128,7 +1153,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "governance",
-    "logo": "databricks",
+    "logo": "academy-catalog",
     "masterclassHref": "/masterclasses/data-governence/unity/index.html",
     "focus": [
       "Unified catalogs",
@@ -1149,7 +1174,8 @@
         "title": "ABAC",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/unity-catalog.webp"
   },
   {
     "slug": "purview",
@@ -1160,7 +1186,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "governance",
-    "logo": "azure",
+    "logo": "academy-governance",
     "masterclassHref": "/masterclasses/data-governence/purview-sandbox/index.html",
     "focus": [
       "Ingestion scans",
@@ -1190,7 +1216,8 @@
         "title": "Policy and stewardship",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/purview.webp"
   },
   {
     "slug": "full-stack-masterclass",
@@ -1201,7 +1228,7 @@
     "duration": "Schedule on request",
     "featured": false,
     "domain": "full-stack",
-    "logo": "nodejs",
+    "logo": "academy-stack",
     "masterclassHref": "/masterclasses/full-stack/index.html",
     "focus": [
       "Frontend architecture",
@@ -1223,7 +1250,7 @@
         "topics": []
       }
     ],
-    "image": "/media/Full-stack-web.png"
+    "image": "/images/course-artwork/full-stack-masterclass.webp"
   },
   {
     "slug": "python-fastapi",
@@ -1255,7 +1282,8 @@
         "title": "Full-stack architecture",
         "topics": []
       }
-    ]
+    ],
+    "image": "/images/course-artwork/python-fastapi.webp"
   },
   {
     "slug": "nodejs-react-nextjs",
@@ -1266,7 +1294,7 @@
     "duration": "Schedule on request",
     "featured": true,
     "domain": "full-stack",
-    "logo": "react",
+    "logo": "academy-stack",
     "masterclassHref": "/masterclasses/full-stack/nodejs-react-nextjs/index.html",
     "focus": [
       "React",
@@ -1288,7 +1316,7 @@
         "topics": []
       }
     ],
-    "image": "/media/React-logo.png"
+    "image": "/images/course-artwork/nodejs-react-nextjs.webp"
   },
   {
     "slug": "dotnet-csharp",
@@ -1321,7 +1349,7 @@
         "topics": []
       }
     ],
-    "image": "/media/Microsoft-.net.png"
+    "image": "/images/course-artwork/dotnet-csharp.webp"
   },
   {
     "slug": "java-full-stack-development",
@@ -1354,6 +1382,6 @@
         "topics": []
       }
     ],
-    "image": "/media/Java-logo.png"
+    "image": "/images/course-artwork/java-full-stack-development.webp"
   }
 ]

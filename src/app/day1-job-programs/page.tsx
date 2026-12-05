@@ -5,7 +5,7 @@ import { ArrowRight, BadgeCheck, BookOpenCheck, BriefcaseBusiness, CheckCircle2,
 import { contact } from '@/lib/contactInfo';
 
 export const metadata: Metadata = {
-  title: 'Day1 Job-Programs',
+  title: 'Job-Ready Guarantee Tracks',
   description: 'Compare Spark, Prime and Apex pathway fees, GST, project work, R&D phases, stipend and trainee salary support, and completion proof.',
 };
 
@@ -45,8 +45,8 @@ const card = 'rounded-[18px] border border-neutral-200 bg-surface p-5 sm:p-6';
 const primary = 'inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#2f54eb] px-5 py-3 text-[15px] font-semibold text-white transition hover:bg-[#2443c8]';
 const secondary = 'inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-neutral-300 bg-surface px-5 py-3 text-[15px] font-semibold text-ink hover:border-accent hover:text-accent';
 const callback = (topic: string) => '/request-callback?course=' + encodeURIComponent(topic);
-const guidance = callback('Day1 Job-Programs — Pricing Guidance');
-const planLink = (name: string) => callback('Day1 Job-Programs — ' + name);
+const guidance = callback('Job-Ready Guarantee Tracks — Pricing Guidance');
+const planLink = (name: string) => callback('Job-Ready Guarantee Tracks — ' + name);
 const rows = [
   { label: 'Pathway Fee', values: plans.map(p => p.fee + ' + GST') },
   { label: 'Salary/Stipend', values: plans.map(p => p.salary) },
@@ -61,7 +61,7 @@ export default function Day1JobProgramsPage() {
     <section className="border-b border-neutral-200 bg-subtle">
       <div className={`${wrap} grid items-center gap-8 py-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:py-16`}>
         <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">Day1 Job-Programs</p>
+          <p className="text-sm font-semibold uppercase tracking-[0.12em] text-accent">Job-Ready Guarantee Tracks</p>
           <h1 className="mt-4 text-balance text-4xl font-semibold leading-[1.08] tracking-[-0.045em] text-ink sm:text-5xl lg:text-[3.7rem]">Real work. Real salary. Real career.</h1>
           <p className="mt-5 max-w-xl text-lg leading-8 text-neutral-600">Compare the pathway fee, project proof, R&D support, and trainee salary options before you choose your commitment.</p>
           <div className="mt-7 flex flex-wrap gap-3"><Link className={primary} href={guidance}>Get Plan Guidance <ArrowRight aria-hidden="true" className="size-4" /></Link><a className={secondary} href="#plans">Compare Plans</a></div>

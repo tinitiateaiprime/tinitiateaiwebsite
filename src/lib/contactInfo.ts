@@ -5,7 +5,7 @@ export const contact = {
   usWhatsapp: { href: 'https://wa.me/12148305043' },
   phones: [
     { region: 'India', label: '+91 6309123485', href: 'tel:+916309123485' },
-    { region: 'USA', label: '(+1) 214-830-5043', href: 'tel:+12148305043' },
+    { region: 'USA', label: '+1 214 830 5043', href: 'tel:+12148305043' },
   ],
   offices: [
     {

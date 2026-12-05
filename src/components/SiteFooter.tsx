@@ -9,7 +9,7 @@ const explore = [
   { href: '/request-callback', label: 'Book 2 free sessions' },
   { href: '/paths', label: 'Compare career paths' },
   { href: '/courses', label: 'Live Courses' },
-  { href: '/day1-job-programs', label: 'Day1 Job-Programs' },
+  { href: '/day1-job-programs', label: 'Job-Ready Guarantee Tracks' },
   { href: '/masterclasses', label: 'Free MasterClasses' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
