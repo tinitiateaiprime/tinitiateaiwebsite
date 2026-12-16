@@ -46,9 +46,9 @@ function mountCurriculumFiddles() {
     if (!name) continue;
 
     link.href = `/fiddles/${subject}.html`;
-    link.target = '_blank';
+    link.target = '_self';
     link.rel = 'noopener noreferrer';
-    link.title = `${label} (opens in a new tab)`;
+    link.title = `${label}`;
     link.dataset.tiaFiddle = subject;
     link.setAttribute('aria-label', link.title);
 
@@ -57,7 +57,7 @@ function mountCurriculumFiddles() {
     const arrow = link.querySelector('.mega-item-arrow');
 
     if (arrow) {
-      arrow.textContent = '\u2197';
+      arrow.textContent = ';
       arrow.setAttribute('aria-hidden', 'true');
     }
 
