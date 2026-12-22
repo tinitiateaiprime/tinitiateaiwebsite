@@ -57,7 +57,7 @@ function mountCurriculumFiddles() {
     const arrow = link.querySelector('.mega-item-arrow');
 
     if (arrow) {
-      arrow.textContent = ';
+      arrow.textContent = '';
       arrow.setAttribute('aria-hidden', 'true');
     }
 
