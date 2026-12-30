@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tinitiate course launch pad</title>
+<meta name="claude:search" content="A home page with one coloured card per training course, and a slide-style page for each course. Each course page answers eight questions: jobs, chances, topics, a step-by-step sample class, job help and how to start. Visitors pick a course and move with Next, Previous or the arrow keys. Also called a course landing page or webinar deck.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#home" class="logo"><img src="assets/logo.png" alt="Tinitiate AI. Learn. Build. Lead the future. Go to the launch pad" width="900" height="121"></a>
+  <span id="where"></span>
+  <button id="full" type="button">Full screen</button>
+</header>
+<main id="main"><p class="loading">Loading courses…</p></main>
+<nav id="rail" aria-label="Sections of this course" hidden></nav>
+<script src="courses/_list.js"></script>
+<script src="courses/_shared.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
