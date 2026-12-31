@@ -1,24 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Served at /masterclasses, so its files are named with their full /demo/ address (see next.config.ts) -->
 <meta charset="utf-8">
-<title>Tinitiate course launch pad</title>
-<meta name="claude:search" content="A home page with one coloured card per training course, and a slide-style page for each course. Each course page answers eight questions: jobs, chances, topics, a step-by-step sample class, job help and how to start. Visitors pick a course and move with Next, Previous or the arrow keys. Also called a course landing page or webinar deck.">
+<title>Tinitiate AI masterclass</title>
+<meta name="claude:search" content="A training company's masterclass website. It opens with five self-moving slides. On each, a large headline sits on a bright colour cut like an arrow, which points at a picture: four steps going up from basics to job preparation, course areas with tool logos, two instructors, three student projects and a corrected resume. Below are course cards, free job guides and a searchable list of free lessons. Each course has its own eight-section page with a tappable illustrated road of ten steps.">
+<meta name="description" content="35 live courses, from Python and SQL to AI, full stack, data engineering and data governance, with roadmaps, free lessons and job readiness guides from Tinitiate AI.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/demo/assets/mark.svg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="/demo/assets/style.css">
 </head>
 <body>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
 <header class="top">
-  <a href="#home" class="logo"><img src="assets/logo.png" alt="Tinitiate AI. Learn. Build. Lead the future. Go to the launch pad" width="900" height="121"></a>
-  <span id="where"></span>
+  <a href="#top" class="logo"><img src="/demo/assets/logo.png" alt="Tinitiate AI masterclass home" width="900" height="121"></a>
+  <nav id="bar" aria-label="On this page"></nav>
   <button id="full" type="button">Full screen</button>
+  <a class="cta" href="https://tinitiateai.com/request-callback" id="book">Book 2 free classes</a>
+  <details id="menu"><summary>Menu</summary><nav aria-label="All pages"></nav></details>
 </header>
-<main id="main"><p class="loading">Loading courses…</p></main>
+<main id="main" tabindex="-1"><p class="loading">Loading courses…</p></main>
 <nav id="rail" aria-label="Sections of this course" hidden></nav>
-<script src="courses/_list.js"></script>
-<script src="courses/_shared.js"></script>
-<script src="assets/icons.js"></script>
-<script src="assets/app.js"></script>
+<footer id="foot"></footer>
+<script src="/demo/courses/_list.js"></script>
+<script src="/demo/courses/_shared.js"></script>
+<script src="/demo/courses/_home.js"></script>
+<script src="/demo/assets/icons.js"></script>
+<script src="/demo/assets/hero.js"></script>
+<script src="/demo/assets/app.js"></script>
 </body>
 </html>

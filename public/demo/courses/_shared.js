@@ -2,16 +2,15 @@
 // Anything written as [[like this]] shows on the page as a yellow "Team to add" label
 // and is counted in the team checklist at the bottom of the launch pad.
 window.SHARED = {
-  showTeamChecklist: true, // change to false to hide the checklist from the launch pad
+  showTeamChecklist: false, // true shows a checklist of unfinished [[...]] text at the bottom of the home page
 
-  home: {
-    title: "Which tech career will you start?",
-    lead: "Pick a course to see the jobs, the work, the topics and a sample class, so you can choose the one that fits you."
-  },
-
-  bookLink: "https://tinitiateai.com/request-callback",
   phones: [["India", "+91 6309123485"], ["USA", "+1 214 830 5043"]],
   email: "contact@tinitiateai.com",
+  batchNote: "Weekday and weekend batches are available. Ask us for the next start date and the fee.",
+  siteLinks: [
+    ["Tinitiate AI", [["Main website", "/"], ["All courses", "/courses"], ["Career paths", "/paths"], ["About us", "/about"], ["Contact", "/contact"]]],
+    ["Follow us", [["LinkedIn", "https://www.linkedin.com/company/tinitiate-ai/"], ["YouTube", "https://www.youtube.com/channel/UCXVm8lbVkHOxEJ4XzggTeJw"], ["Instagram", "https://www.instagram.com/tinitiate.ai/"], ["Privacy", "/privacy-policy"], ["Terms", "/terms"]]]
+  ],
   offices: [
     ["Hyderabad", "2nd Floor, Prime Villa, 13-16, Road No. 1, Krishna Nagar, Dilsukhnagar, Hyderabad, Telangana 500060"],
     ["Irving, Texas", "1420 Valley Trl, Irving, TX 75063, USA"]
@@ -27,18 +26,10 @@ window.SHARED = {
     url: "https://news.careers360.com/tech-hiring-india-2026-entry-senior-level-jobs-data-engineering-share-doubles-freshers-experienced-linkedin-naukri-job-posting"
   },
 
-  // Section 7
-  help: [
-    ["Real projects", "You build working projects for your portfolio, using Git and sprints the way tech teams do."],
-    ["Resume and LinkedIn", "We help you write a profile that is built around those projects."],
-    ["Interview practice", "You rehearse technical and HR rounds before the real ones."],
-    ["Job guidance", "Mentors guide your search until you are interview-ready."]
-  ],
-
   // Section 8
   steps: [
     ["Ask for a call", "A mentor calls you within a day. No card needed."],
-    ["Attend 2 free sessions", "See how we teach, meet your mentor and check that the course fits you."],
+    ["Attend 2 free classes", "See how we teach, meet your mentor and check that the course fits you."],
     ["Join a batch", "Choose weekday or weekend classes. Recordings help if you miss one."]
   ],
   faq: [

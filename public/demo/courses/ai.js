@@ -24,7 +24,7 @@ COURSE("ai", {
     source: "CIEL HR analysis, reported by Business Today, September 2026",
     url: "https://www.businesstoday.in/jobs/story/ai-job-shift-agentic-ai-engineers-emerge-as-the-hottest-tech-hire-demand-up-260-percent-553968-2026-09-08",
     roles: ["AI Engineer", "AI Developer", "Prompt Engineer", "ML Engineer", "Agentic App Developer"],
-    hiring: "[[Names of companies hiring for AI roles]]",
+    hiring: "",
     salary: [["Fresher", 6, 9], ["1 to 3 years", 10.3, 11.3], ["3 to 6 years", 15.3, 17], ["6 to 9 years", 22.5, 29.8]], // from, to, in lakh per year
     salaryFrom: ["AmbitionBox", "Taggd"],
     salaryNote: "Averages from salaries people reported. The 6 to 9 year range comes from only 39 people, and the fresher range is a recruiter's estimate.",
@@ -61,23 +61,20 @@ COURSE("ai", {
   },
 
   topics: {
-    title: "From your first line of Python to AI that does the work",
-    stages: [
-      ["Basics", [
-        ["Python", "Learn the language that most AI apps are written in.", ["Variables and operators", "Collections and strings", "Functions", "Handling errors"]],
-        ["AI MasterClass", "Understand how today's AI works and what it can't do.", ["Foundation models", "Prompt engineering", "Answering from documents (RAG)", "Agentic systems"]]
-      ]],
-      ["Core skills", [
-        ["Claude SDK", "Build apps with Claude that can use tools.", ["Claude app development", "Tool use", "Connecting to other systems (MCP)", "Agents"]],
-        ["Google Gemini SDK", "Build with Google's models.", ["Gemini SDK", "Agent Development Kit"]],
-        ["Python FastAPI", "Put your AI behind a real app that others can use.", ["API development", "Async services"]]
-      ]],
-      ["Job ready", [
-        ["Agentic Development", "Build AI that plans and completes tasks in several steps.", ["AI agents", "Agentic loops", "Multi-agent swarms"]],
-        ["LangGraph and CrewAI", "Use popular frameworks to make agents work together.", ["Stateful workflows", "Agent roles", "Guardrails"]],
-        ["AWS and Azure AI", "Run AI apps on the clouds that companies use.", ["AWS Bedrock", "AWS Strands", "Azure Foundry"]]
-      ]]
-    ],
+    title: "Ten steps from your first line of Python to AI that does the work",
+    // Each step: [name, one plain line, what you learn, logos, free lesson]. Steps 1 to 3 are Basics, 4 to 7 Core skills, 8 to 10 Job ready
+    roads: [{ name: "AI", steps: [
+      ["Python", "The language most AI apps are written in, taught from zero.", ["Variables, collections and functions", "Reading files and calling APIs", "Handling errors"], ["Python"], "foundational/python/index.html"],
+      ["How models learn", "What happens inside a neural network, without heavy maths.", ["Neural networks, layer by layer", "Images, text and the transformer", "Training a small model in PyTorch"], ["PyTorch", "TensorFlow"], "automation-ml-ai-agentic/index.html"],
+      ["Generative AI", "Meet the models behind today's assistants and learn their limits.", ["GPT, Claude, Gemini and Llama", "Tokens, context and temperature", "Running open models on your laptop"], ["OpenAI", "Claude", "Ollama"], "automation-ml-ai-agentic/genai.html"],
+      ["Prompt engineering", "Give clear instructions and get answers a program can use.", ["Examples and step-by-step reasoning", "Structured output that code can read", "Testing one prompt against another"], ["Pydantic", "OpenAI"], "ai/index.html"],
+      ["RAG and vector databases", "Make AI answer from your documents and show its source.", ["Splitting and searching documents", "Meaning search plus keyword search", "Ranking the best passages"], ["Pinecone", "Milvus", "Qdrant"], "ai/langgraph/index.html"],
+      ["Tools and MCP", "Let AI use other software safely.", ["How the Model Context Protocol works", "Connecting databases, GitHub and Slack", "Building your own MCP server"], ["MCP", "Claude"], "ai/claude-sdk/index.html"],
+      ["Memory and rules", "Give an agent skills, a memory and limits it must follow.", ["Skills it can load when needed", "Remembering across sessions", "Rules and guardrails"], ["Claude", "LangGraph"], "agentic-development/index.html"],
+      ["Agent teams", "Several agents that plan, work and check each other.", ["Plan, act, reflect loops", "Supervisors and worker agents", "Asking a person to approve"], ["LangGraph", "CrewAI"], "ai/crewai/index.html"],
+      ["Tune, test and monitor", "Keep an AI app correct, fast and affordable once people use it.", ["Fine-tuning a small model (LoRA)", "Automatic tests for answers", "Tracking cost, speed and mistakes"], ["Langfuse", "Hugging Face"], "ai/aws-bedrock/index.html"],
+      ["Capstone project", "Build, deploy and present a complete AI agent.", ["An agent with tools and RAG", "Deployed with FastAPI and Docker", "A GitHub portfolio you can demo"], ["FastAPI", "Docker", "Git"], "ai/index.html"]
+    ] }],
     tools: ["Python", "OpenAI", "Claude", "LangChain", "Hugging Face", "Pinecone"]
   },
 
@@ -116,9 +113,6 @@ COURSE("ai", {
   },
 
   start: {
-    title: "Try two classes free, then decide",
-    batches: [["Weekday batch", "[[Weekday start date and time]]"], ["Weekend batch", "[[Weekend start date and time]]"], ["Course fee", "[[Course fee]]"]]
-  },
-
-  review: ["Chance and work ratings in section 3", "Project ideas in section 7"]
+    title: "Try two classes free, then decide"
+  }
 });
