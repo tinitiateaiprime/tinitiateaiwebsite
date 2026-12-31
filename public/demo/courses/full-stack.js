@@ -61,23 +61,58 @@ COURSE("full-stack", {
   },
 
   topics: {
-    title: "One layer at a time, until you can build a whole product",
-    stages: [
-      ["Basics", [
-        ["Programming foundations", "Learn to think in steps and write clean code.", ["Programming basics", "Data structures", "Objects and classes"]],
-        ["APIs", "Learn how apps talk to each other.", ["REST", "GraphQL", "gRPC"]],
-        ["Authentication", "Let the right people in and keep others out.", ["OAuth", "OpenID Connect"]]
-      ]],
-      ["Core skills", [
-        ["Full Stack MasterClass", "See how all the layers of an app work together.", ["Frontend architecture", "Backend services", "Databases"]],
-        ["Node.js, React and Next.js", "Build fast, modern websites with JavaScript.", ["React", "Next.js App Router", "Node.js"]],
-        ["Microservices", "Split a big app into small parts that work together.", ["Service boundaries", "Distributed systems", "Event-driven design"]]
-      ]],
-      ["Job ready", [
-        ["Java Full Stack", "A backend used widely in large companies.", ["Spring Boot", "Microservices"]],
-        ["Python FastAPI", "A quick way to build backends, often used with AI.", ["API development", "Async services"]],
-        ["C# and .NET", "Microsoft's platform for business apps.", ["C#", "ASP.NET architecture"]]
-      ]]
+    title: "Ten steps from your first web page to a complete product",
+    pick: "Choose your stack", // shown above the choices
+    // Each step: [name, one plain line, what you learn, logos, free lesson]. Steps 1 to 3 are Basics, 4 to 7 Core skills, 8 to 10 Job ready
+    roads: [
+      { name: "React and Next.js", logo: "Next.js", steps: [
+        ["Web basics", "Build your first pages and put them online.", ["HTML and CSS", "JavaScript", "Git and GitHub"], ["HTML", "Git"], "foundational/index.html"],
+        ["Programming foundations", "Learn to think in steps and write clean code.", ["Programming basics in JavaScript", "Data structures", "Objects and classes"], ["Data structures"], "foundational/data-structures/index.html"],
+        ["Databases", "Store data well and get it back quickly.", ["Tables, keys and joins", "SQL from zero", "Designing for a real app"], ["PostgreSQL"], "foundational/sql/index.html"],
+        ["APIs", "How the screen talks to the server.", ["REST", "GraphQL", "gRPC"], ["OpenAPI", "GraphQL"], "foundational/apis/index.html"],
+        ["React", "Build screens from small, reusable parts.", ["Components, props and state", "Forms and data loading", "TypeScript"], ["React"], "full-stack/nodejs-react-nextjs/index.html"],
+        ["Next.js", "Fast websites that render on the server.", ["App Router and layouts", "Server and client components", "Server Actions and streaming"], ["Next.js"], "full-stack/nodejs-react-nextjs/index.html"],
+        ["Node.js", "Run JavaScript on the server.", ["The event loop", "Building API endpoints", "Working with a database"], ["Node.js"], "full-stack/nodejs-react-nextjs/index.html"],
+        ["Login and security", "Let the right people in and keep others out.", ["OAuth and OpenID Connect", "Tokens and sessions", "Roles and permissions"], ["OAuth", "OpenID Connect"], "foundational/authentication/index.html"],
+        ["Microservices", "Split a big app into small parts that work together.", ["Where to draw the lines", "Messages and events", "When one app is better"], ["Microservices"], "foundational/microservices/index.html"],
+        ["Capstone project", "Plan, build and launch a product of your own.", ["Screen, server and database", "Deployed with Docker or Vercel", "A live link for your resume"], ["React", "Node.js", "Docker"], "full-stack/index.html"]
+      ] },
+      { name: "Java", logo: "Java", steps: [
+        ["Web basics", "Build your first pages and put them online.", ["HTML and CSS", "JavaScript", "Git and GitHub"], ["HTML", "Git"], "foundational/index.html"],
+        ["Programming foundations", "Learn to think in steps and write clean code.", ["Programming basics in Java", "Data structures", "Objects and classes"], ["Data structures"], "foundational/data-structures/index.html"],
+        ["Databases", "Store data well and get it back quickly.", ["Tables, keys and joins", "SQL from zero", "Designing for a real app"], ["PostgreSQL"], "foundational/sql/index.html"],
+        ["APIs", "How the screen talks to the server.", ["REST", "GraphQL", "gRPC"], ["OpenAPI", "GraphQL"], "foundational/apis/index.html"],
+        ["Java 21", "The language behind many banks and airlines.", ["Modern Java features", "Collections and streams", "Virtual threads"], ["Java"], "full-stack/java-fullstack/index.html"],
+        ["Spring Boot", "Build a dependable backend quickly.", ["REST services", "Spring Data JPA and Hibernate", "Transactions and database migrations"], ["Spring Boot"], "full-stack/java-fullstack/index.html"],
+        ["React for Java developers", "Put a modern screen on your backend.", ["Components and state", "Calling your Spring API", "Forms and errors"], ["React"], "full-stack/nodejs-react-nextjs/index.html"],
+        ["Login and security", "Let the right people in and keep others out.", ["OAuth and OpenID Connect", "Tokens and sessions", "Roles and permissions"], ["OAuth", "OpenID Connect"], "foundational/authentication/index.html"],
+        ["Spring Cloud", "Run many Java services as one system.", ["API gateway", "Service boundaries", "Caching"], ["Spring Boot", "Microservices"], "full-stack/java-fullstack/index.html"],
+        ["Capstone project", "Plan, build and launch a product of your own.", ["Screen, server and database", "Packaged with Docker", "A live link for your resume"], ["Java", "React", "Docker"], "full-stack/index.html"]
+      ] },
+      { name: "Python", logo: "Python", steps: [
+        ["Web basics", "Build your first pages and put them online.", ["HTML and CSS", "JavaScript", "Git and GitHub"], ["HTML", "Git"], "foundational/index.html"],
+        ["Programming foundations", "Learn to think in steps and write clean code.", ["Programming basics in Python", "Data structures", "Objects and classes"], ["Data structures"], "foundational/data-structures/index.html"],
+        ["Databases", "Store data well and get it back quickly.", ["Tables, keys and joins", "SQL from zero", "Designing for a real app"], ["PostgreSQL"], "foundational/sql/index.html"],
+        ["APIs", "How the screen talks to the server.", ["REST", "GraphQL", "gRPC"], ["OpenAPI", "GraphQL"], "foundational/apis/index.html"],
+        ["Python for the web", "Write code that handles many requests at once.", ["Async and await", "Types and validation", "Project structure"], ["Python", "Pydantic"], "foundational/python/index.html"],
+        ["FastAPI", "A quick way to build backends, often used with AI.", ["Routes, services and repositories", "Automatic API documentation", "Dependency injection"], ["FastAPI"], "full-stack/python-fastapi/index.html"],
+        ["React for Python developers", "Put a modern screen on your backend.", ["Components and state", "Calling your FastAPI service", "Forms and errors"], ["React"], "full-stack/nodejs-react-nextjs/index.html"],
+        ["Login and security", "Let the right people in and keep others out.", ["OAuth and OpenID Connect", "Tokens and sessions", "Roles and permissions"], ["OAuth", "OpenID Connect"], "foundational/authentication/index.html"],
+        ["Testing and background work", "Keep the app correct and fast.", ["Tests with Pytest", "Background tasks", "Database migrations with Alembic"], ["Python", "GitHub Actions"], "full-stack/python-fastapi/index.html"],
+        ["Capstone project", "Plan, build and launch a product of your own.", ["Screen, server and database", "Packaged with Docker", "A live link for your resume"], ["FastAPI", "React", "Docker"], "full-stack/index.html"]
+      ] },
+      { name: "C# and .NET", logo: "C# and .NET", steps: [
+        ["Web basics", "Build your first pages and put them online.", ["HTML and CSS", "JavaScript", "Git and GitHub"], ["HTML", "Git"], "foundational/index.html"],
+        ["Programming foundations", "Learn to think in steps and write clean code.", ["Programming basics in C#", "Data structures", "Objects and classes"], ["Data structures"], "foundational/data-structures/index.html"],
+        ["Databases", "Store data well and get it back quickly.", ["Tables, keys and joins", "SQL from zero", "Designing for a real app"], ["PostgreSQL"], "foundational/sql/index.html"],
+        ["APIs", "How the screen talks to the server.", ["REST", "GraphQL", "gRPC"], ["OpenAPI", "GraphQL"], "foundational/apis/index.html"],
+        ["C#", "Microsoft's main language for business software.", ["Types and classes", "LINQ", "Async code"], ["C#"], "full-stack/dotnet-csharp/index.html"],
+        ["ASP.NET Core", "Build fast web APIs on .NET 8.", ["Minimal APIs and controllers", "Entity Framework Core", "Logging and monitoring"], ["C# and .NET"], "full-stack/dotnet-csharp/index.html"],
+        ["The screen: Blazor or React", "Choose C# or JavaScript for the front.", ["Blazor components", "React with a .NET API", "Forms and errors"], ["C# and .NET", "React"], "full-stack/dotnet-csharp/index.html"],
+        ["Login and security", "Let the right people in and keep others out.", ["OAuth and OpenID Connect", "Tokens and sessions", "Roles and permissions"], ["OAuth", "OpenID Connect"], "foundational/authentication/index.html"],
+        ["Clean architecture", "Organise a large app so a team can work on it.", ["Layers and domains", "Commands and queries", "Testing"], ["C# and .NET"], "full-stack/dotnet-csharp/index.html"],
+        ["Capstone project", "Plan, build and launch a product of your own.", ["Screen, server and database", "Deployed to Azure", "A live link for your resume"], ["C# and .NET", "Azure", "Git"], "full-stack/index.html"]
+      ] }
     ],
     tools: ["React", "Node.js", "Java", "FastAPI", "PostgreSQL", "Git"]
   },
@@ -113,9 +148,6 @@ COURSE("full-stack", {
   },
 
   start: {
-    title: "Try two classes free, then decide",
-    batches: [["Weekday batch", "[[Weekday start date and time]]"], ["Weekend batch", "[[Weekend start date and time]]"], ["Course fee", "[[Course fee]]"]]
-  },
-
-  review: ["Chance and work ratings in section 3", "Project ideas in section 7"]
+    title: "Try two classes free, then decide"
+  }
 });

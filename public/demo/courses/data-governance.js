@@ -24,7 +24,7 @@ COURSE("data-governance", {
     source: "Fisher Phillips guide to India's DPDP rules",
     url: "https://www.fisherphillips.com/en/insights/insights/indias-new-data-privacy-rules-are-here",
     roles: ["Data Governance Analyst", "Data Steward", "Data Quality Analyst", "Metadata Specialist"],
-    hiring: "[[Names of companies hiring for governance roles]]",
+    hiring: "",
     salary: [["Data analyst, fresher", 3.5, 5.1], ["Data analyst, 1-3 yrs", 5.2, 5.7], ["Governance analyst", 6, 14], ["Data steward", 7, 16]], // from, to, in lakh per year
     salaryFrom: ["AmbitionBox", "Glassdoor"],
     salaryNote: "Data analyst is a common way in. The last two are typical ranges at all experience levels, from 43 and 61 people.",
@@ -61,21 +61,20 @@ COURSE("data-governance", {
   },
 
   topics: {
-    title: "Learn the ideas first, then the three tools companies use",
-    stages: [
-      ["Basics", [
-        ["SQL", "Read and check data yourself.", ["Database and schema basics", "Reading tables", "Adding and changing data"]],
-        ["Governance MasterClass", "Learn the ideas that every tool is built on.", ["Data catalogs and data maps", "Lineage: where data came from", "Stewardship: who looks after it", "Access policies"]]
-      ]],
-      ["Core skills", [
-        ["Microsoft Purview", "Scan a company's data and see what is in it.", ["Ingestion scans", "Lineage", "Stewardship", "Practice sandbox"]],
-        ["Unity Catalog", "Control access to all data in Databricks from one place.", ["Unified catalogs", "Access control"]]
-      ]],
-      ["Job ready", [
-        ["Apache Atlas", "Use the open-source tool for tracking data.", ["Metadata management", "Catalogs", "Lineage"]],
-        ["Governance project", "Set up owners, rules and lineage for a sample company.", ["Find personal data", "Set access rules", "Present your plan"]]
-      ]]
-    ],
+    title: "Ten steps from reading a table to running data governance",
+    // Each step: [name, one plain line, what you learn, logos, free lesson]. Steps 1 to 3 are Basics, 4 to 7 Core skills, 8 to 10 Job ready
+    roads: [{ name: "Data Governance", steps: [
+      ["SQL", "Read and check data yourself.", ["Databases, schemas and tables", "Finding and counting rows", "Joining tables"], ["PostgreSQL"], "foundational/sql/index.html"],
+      ["Governance basics", "Learn the ideas every tool is built on.", ["The DAMA framework in plain words", "Data owner and data steward", "Business terms and technical terms"], [], "data-governence/index.html"],
+      ["Privacy laws", "Know what companies must do with personal data.", ["GDPR, CCPA, HIPAA and India's DPDP", "Requests to see or delete data", "Audit records and how long to keep them"], [], "data-governence/index.html"],
+      ["Catalogue and discovery", "Help people find the right data and understand it.", ["Scanning systems automatically", "A shared business glossary", "Tagging personal and payment data"], ["Microsoft Purview", "Apache Atlas"], "data-governence/purview-sandbox/index.html"],
+      ["Lineage", "Trace any number back to where it began.", ["Following data through a pipeline", "Lineage for a single column", "What breaks if this table changes?"], ["Apache Atlas", "Unity Catalog"], "data-governence/atlas/index.html"],
+      ["Data quality", "Catch wrong data before a report does.", ["What makes data good", "Automatic checks and rules", "Alerts when data drifts"], ["Python"], "data-governence/index.html"],
+      ["Master data", "One correct record for each customer or product.", ["Matching and merging duplicates", "Choosing the golden record", "Hierarchies"], ["Databricks"], "data-governence/index.html"],
+      ["Access and masking", "Show each person only what they need.", ["Access by role and by attribute", "Masking and tokenising", "Zero-trust access policies"], ["Unity Catalog", "Databricks"], "data-governence/unity/index.html"],
+      ["Company platforms", "Work in the tools large companies use.", ["Microsoft Purview in practice", "How Collibra and Alation work", "Setting policies across tools"], ["Microsoft Purview", "Azure"], "data-governence/purview-sandbox/index.html"],
+      ["Capstone project", "Set up governance for a sample company and defend it.", ["Owners, rules and service levels", "A practice privacy audit", "A presentation to leadership"], ["Microsoft Purview", "Unity Catalog"], "data-governence/index.html"]
+    ] }],
     tools: ["SQL", "Microsoft Purview", "Unity Catalog", "Apache Atlas", "Databricks"]
   },
 
@@ -114,9 +113,6 @@ COURSE("data-governance", {
   },
 
   start: {
-    title: "Try two classes free, then decide",
-    batches: [["Weekday batch", "[[Weekday start date and time]]"], ["Weekend batch", "[[Weekend start date and time]]"], ["Course fee", "[[Course fee]]"]]
-  },
-
-  review: ["Chance and work ratings in section 3", "Project ideas in section 7", "The governance project step in section 5", "The four job titles in section 2, because your website has no governance career path"]
+    title: "Try two classes free, then decide"
+  }
 });

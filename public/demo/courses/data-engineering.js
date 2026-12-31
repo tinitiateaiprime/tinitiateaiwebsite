@@ -68,23 +68,82 @@ COURSE("data-engineering", {
 
   // 5. What will I learn?
   topics: {
-    title: "Nine steps from your first query to a full data platform",
-    stages: [
-      ["Basics", [
-        ["SQL", "Ask questions of a database and get answers.", ["Database and schema basics", "Creating tables", "Adding and changing data", "Analytical queries"]],
-        ["Python", "Write small programs that handle data for you.", ["Variables and operators", "Collections and strings", "Functions", "Handling errors"]]
-      ]],
-      ["Core skills", [
-        ["Data Engineering MasterClass", "See how all the parts of a data platform fit together.", ["Data lakes and warehouses", "ETL and ELT", "Pipelines and orchestration", "Lakehouses"]],
-        ["PySpark", "Process data that is too big for one computer.", ["Cluster architecture", "How Spark splits up work", "DAG execution"]],
-        ["Databricks", "Use one workspace for storing and processing data.", ["Lakehouse architecture", "Delta Lake", "Unity Catalog"]]
-      ]],
-      ["Job ready", [
-        ["AWS Data Engineering", "Build data platforms on Amazon's cloud.", ["S3 storage", "Glue", "Athena"]],
-        ["Azure Data Engineering", "Do the same on Microsoft's cloud.", ["Data Factory and Data Lake Storage", "Synapse", "Microsoft Fabric"]],
-        ["Snowflake", "Work with a popular cloud data warehouse.", ["Snowflake architecture", "Tables", "Loading data"]],
-        ["Data Governance", "Keep the data safe, clear and trusted.", ["Data catalogs", "Lineage", "Access policies"]]
-      ]]
+    title: "Ten steps from your first query to a full data platform",
+    pick: "Choose your platform", // shown above the choices
+    // Each step: [name, one plain line, what you learn, logos, free lesson]. Steps 1 to 3 are Basics, 4 to 7 Core skills, 8 to 10 Job ready
+    roads: [
+      { name: "AWS", logo: "AWS", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Cloud basics", "Find your way around AWS and keep it secure.", ["Regions and networks", "Users, roles and permissions", "Budgets and tags"], ["AWS", "IAM"], "aws-dataengineering/index.html"],
+        ["S3 data lake", "Store raw and clean data in an organised way.", ["Raw, curated and analytics layers", "Partitions and Parquet files", "Storage classes to save money"], ["S3 storage", "Parquet"], "pyspark/cloud-storage.html"],
+        ["Bring data in", "Copy databases and catch live events.", ["Database copy with DMS", "Live streams with Kinesis", "Managed Kafka"], ["Kinesis", "Kafka"], "aws-dataengineering/index.html"],
+        ["AWS Glue", "Clean and transform data without managing servers.", ["Crawlers and the Data Catalog", "Spark ETL jobs", "Loading only what is new"], ["Glue", "Spark"], "aws-dataengineering/index.html"],
+        ["Big data and streams", "Process more data than one machine can hold.", ["Spark on EMR", "Streaming with Flink", "Small jobs on Lambda"], ["Spark", "Flink", "Lambda"], "pyspark/cluster-architecture.html"],
+        ["Query and report", "Answer questions and build dashboards.", ["Athena on the lake", "Redshift warehouse", "QuickSight dashboards"], ["Athena", "Redshift", "QuickSight"], "pyspark/mpp-warehouses.html"],
+        ["Schedule and automate", "Run it every night without touching it.", ["Step Functions and Airflow", "Event triggers", "Infrastructure as code"], ["Step Functions", "Airflow", "Terraform"], "aws-dataengineering/demo.html"],
+        ["Security and cost", "Control who sees what, and what it costs.", ["Row and column access", "Encryption and audit logs", "Cutting the bill"], ["Lake Formation", "IAM"], "data-governence/index.html"],
+        ["Capstone project", "A live lakehouse on AWS, end to end.", ["Database changes flow into the lake", "Athena, Redshift and a dashboard", "Deployed from code"], ["Glue", "Athena", "Terraform"], "aws-dataengineering/index.html"]
+      ] },
+      { name: "Azure", logo: "Azure", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Cloud basics", "Find your way around Azure and keep it secure.", ["Subscriptions and resource groups", "Identity with Entra ID", "Budgets and tags"], ["Azure", "Entra ID"], "azure-dataengineering/index.html"],
+        ["Data Lake Storage", "Store raw and clean data in an organised way.", ["Folders and containers", "Access rules", "Storage tiers to save money"], ["ADLS", "Parquet"], "pyspark/cloud-storage.html"],
+        ["Data Factory", "Move data between systems with pipelines.", ["Copying from many sources", "Parameters and loops", "Schedules and triggers"], ["Data Factory", "Microsoft Fabric"], "azure-dataengineering/demo.html"],
+        ["Live data", "Handle events as they happen.", ["Event Hubs", "Stream Analytics", "Real-time data in Fabric"], ["Event Hubs", "Kafka"], "data-engineering/real-time.html"],
+        ["Spark on Azure", "Process big data on Databricks or Fabric.", ["Choosing the right Spark", "Bronze, silver and gold layers", "Running jobs from Data Factory"], ["Databricks", "Spark", "Delta Lake"], "databricks-dataengineering/index.html"],
+        ["Warehouse and reports", "Serve clean data to the business.", ["Synapse and Fabric Warehouse", "Querying files with SQL", "Power BI models"], ["Synapse", "Microsoft Fabric", "Power BI"], "pyspark/mpp-warehouses.html"],
+        ["Load only what changed", "Keep tables fresh without reloading everything.", ["Change tracking in Azure SQL", "Incremental copies", "Keeping history"], ["Azure SQL", "Delta Lake"], "pyspark/streaming-cdc.html"],
+        ["Governance and DevOps", "Make it safe, traceable and repeatable.", ["Purview scans and lineage", "Secrets in Key Vault", "Automatic deployments"], ["Microsoft Purview", "Key Vault", "Azure DevOps"], "data-governence/purview-sandbox/index.html"],
+        ["Capstone project", "From Azure SQL to a Power BI report.", ["Changes flow into the lake", "Spark builds clean tables", "Lineage and secure deployment"], ["Data Factory", "Databricks", "Power BI"], "azure-dataengineering/index.html"]
+      ] },
+      { name: "Databricks", logo: "Databricks", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Spark basics", "Understand how one job runs on many machines.", ["Drivers, executors and partitions", "DataFrames and Spark SQL", "What makes a job slow"], ["Spark"], "pyspark/cluster-architecture.html"],
+        ["The workspace", "Notebooks, compute and Git in one place.", ["Notebooks and Git folders", "Choosing compute", "Turning things off to save money"], ["Databricks", "Git"], "databricks-dataengineering/index.html"],
+        ["Delta Lake", "Tables on a data lake that you can trust.", ["Safe updates and merges", "Going back in time", "Keeping tables fast"], ["Delta Lake"], "data-engineering/data-lakehouse.html"],
+        ["Auto Loader", "Pick up new files as they arrive.", ["Loading only new files", "Handling changed columns", "Reading from Kafka"], ["Databricks", "Kafka"], "databricks-dataengineering/index.html"],
+        ["Bronze, silver, gold", "Turn raw data into tables people can use.", ["Rules for each layer", "Declarative pipelines", "Dropping or fixing bad rows"], ["Databricks", "Delta Lake"], "data-engineering/data-lakehouse.html"],
+        ["Streaming and changes", "Keep tables up to date all day.", ["Structured Streaming", "Late data and checkpoints", "Change data capture"], ["Spark", "Kafka"], "pyspark/streaming-cdc.html"],
+        ["Unity Catalog", "Control access to all data from one place.", ["Catalogs, schemas and grants", "Row filters and masks", "Automatic lineage"], ["Unity Catalog"], "data-governence/unity/index.html"],
+        ["Jobs and tuning", "Run it on schedule, fast and cheaply.", ["Scheduled jobs with retries", "Deploying with Asset Bundles", "Fixing slow Spark jobs"], ["Databricks", "GitHub Actions"], "pyspark/shuffle-tuning-qna.html"],
+        ["Capstone project", "A streaming lakehouse with a dashboard.", ["Kafka and files into bronze", "Quality checks up to gold", "Access rules, lineage and a dashboard"], ["Databricks", "Kafka", "Unity Catalog"], "databricks-dataengineering/demo.html"]
+      ] },
+      { name: "Snowflake", logo: "Snowflake", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Snowflake basics", "How Snowflake stores and runs things.", ["Storage, compute and services", "Roles, databases and schemas", "How you are billed"], ["Snowflake"], "snowflake-dataengineering/index.html"],
+        ["Compute and cost", "Get speed without a surprise bill.", ["Choosing a warehouse size", "Automatic suspend and resume", "Budgets and monitors"], ["Snowflake"], "snowflake-dataengineering/warehouses.html"],
+        ["Loading data", "Bring files in, once or all day long.", ["Stages for S3 and Azure", "COPY INTO", "Snowpipe for new files"], ["Snowflake", "S3 storage"], "snowflake-dataengineering/tables.html#load-cloud"],
+        ["Speed", "Find out why a query is slow and fix it.", ["Micro-partitions", "Clustering and caches", "Reading a query profile"], ["Snowflake"], "snowflake-dataengineering/internals.html"],
+        ["Modelling", "Shape data for reports, including JSON.", ["Working with JSON", "Star schemas", "Keeping history"], ["Snowflake"], "snowflake-dataengineering/tables.html"],
+        ["Pipelines", "Tables that refresh themselves.", ["Streams and tasks", "Dynamic Tables", "Snowpark and dbt"], ["Snowflake", "dbt", "Python"], "snowflake-dataengineering/features.html#dynamic-tables"],
+        ["Recovery", "Undo mistakes and copy data in seconds.", ["Time Travel", "Bringing back a dropped table", "Zero-copy clones"], ["Snowflake"], "snowflake-dataengineering/features.html#time-travel"],
+        ["Governance and sharing", "Protect data and share it safely.", ["Role design", "Masking and row rules", "Secure data sharing"], ["Snowflake"], "snowflake-dataengineering/interview-qna.html"],
+        ["Capstone project", "A pipeline that refreshes itself, with a dashboard.", ["Files flow in from S3", "Masked personal data", "A Streamlit dashboard"], ["Snowflake", "Streamlit", "dbt"], "snowflake-dataengineering/demo.html"]
+      ] },
+      { name: "Open source", logo: "Spark", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Docker data lab", "Run a whole data platform on your laptop.", ["Containers and networks", "One file starts everything", "Sharing memory between tools"], ["Docker"], "data-engineering/index.html"],
+        ["Databases", "Know the systems your data comes from.", ["PostgreSQL and MySQL design", "Documents in MongoDB", "When to use Redis"], ["PostgreSQL", "MongoDB", "Redis"], "data-engineering/db-explainer.html"],
+        ["Storage and formats", "A cloud-style data lake, on your machine.", ["MinIO, which works like S3", "Parquet, Avro and ORC", "Delta Lake and Iceberg tables"], ["MinIO", "Parquet", "Delta Lake"], "pyspark/cloud-storage.html"],
+        ["PySpark", "Process data that is too big for one computer.", ["DataFrames and Spark SQL", "Joins and shuffles", "Updating tables safely"], ["Spark"], "pyspark/index.html"],
+        ["Change data capture", "Copy every database change as it happens.", ["Reading the database log", "Debezium and Kafka Connect", "Handling changed columns"], ["Kafka", "PostgreSQL"], "pyspark/streaming-cdc.html"],
+        ["Kafka and live data", "Handle events as they happen.", ["Topics, partitions and consumers", "Spark Structured Streaming", "Failed messages"], ["Kafka", "Flink"], "data-engineering/real-time.html"],
+        ["Airflow and Trino", "Schedule pipelines and query everything.", ["Airflow workflows and retries", "Trino across many sources", "Lineage"], ["Airflow", "Trino"], "data-engineering/batch-loading.html"],
+        ["Quality and monitoring", "Know something is wrong before users do.", ["Data quality checks", "Dashboards and alerts", "Automatic tests on GitHub"], ["GitHub Actions", "Superset"], "data-engineering/batch-loading.html"],
+        ["Capstone project", "A real-time lakehouse on your laptop.", ["From PostgreSQL to dashboard, live", "Monitoring and tests", "A demo and diagram for your portfolio"], ["Kafka", "Spark", "Superset"], "data-engineering/data-lakehouse.html"]
+      ] },
+      { name: "dbt", logo: "dbt", steps: [
+        ["SQL and Python", "The two languages every data job asks for, taught from zero.", ["Joins, window functions and CTEs", "Python for files and APIs", "Linux and Git basics"], ["PostgreSQL", "Python", "Git"], "foundational/sql/index.html"],
+        ["Data modelling", "Shape tables so reports are easy.", ["Facts and dimensions", "What one row means", "Where dbt fits"], ["PostgreSQL"], "data-engineering/data-warehouse.html"],
+        ["Set up dbt", "Create a project and connect a warehouse.", ["dbt Core and dbt Cloud", "Connecting DuckDB or Snowflake", "Development and production"], ["dbt", "DuckDB"], "data-engineering/duckdb/index.html"],
+        ["Sources and staging", "Clean raw tables in small, clear steps.", ["Declaring sources", "Light clean-up models", "Linking models with ref()"], ["dbt"], "data-engineering/batch-loading.html"],
+        ["Incremental models", "Process only new rows.", ["Views, tables and incremental", "Choosing by cost and freshness", "Full refreshes"], ["dbt", "Snowflake"], "data-engineering/data-warehouse.html"],
+        ["Testing", "Prove your numbers are right.", ["Built-in tests", "Unit tests", "What to do when a test fails"], ["dbt"], "data-engineering/batch-loading.html"],
+        ["Macros and packages", "Write a rule once and reuse it.", ["Jinja basics", "Your own macros", "Popular packages"], ["dbt", "Python"], "data-engineering/index.html"],
+        ["Snapshots and history", "See what a record looked like last month.", ["Tracking changes over time", "Small reference files", "Late data"], ["dbt"], "data-engineering/data-warehouse.html"],
+        ["Deployment", "Ship changes safely as a team.", ["Automatic checks on each change", "Scheduled runs", "Documentation and shared metrics"], ["GitHub Actions", "Airflow"], "data-engineering/batch-loading.html"],
+        ["Capstone project", "A tested analytics project for an online shop.", ["From raw orders to reports", "Customer history", "Automatic tests and a dashboard"], ["dbt", "Snowflake", "DuckDB"], "snowflake-dataengineering/index.html"]
+      ] }
     ],
     tools: ["Spark", "Databricks", "Snowflake", "Airflow", "Kafka", "dbt"]
   },
@@ -127,10 +186,6 @@ COURSE("data-engineering", {
 
   // 8. How do I start?
   start: {
-    title: "Try two classes free, then decide",
-    batches: [["Weekday batch", "[[Weekday start date and time]]"], ["Weekend batch", "[[Weekend start date and time]]"], ["Course fee", "[[Course fee]]"]]
-  },
-
-  // Things a mentor should check before students see the page
-  review: ["Chance and work ratings in section 3", "Project ideas in section 7"]
+    title: "Try two classes free, then decide"
+  }
 });
